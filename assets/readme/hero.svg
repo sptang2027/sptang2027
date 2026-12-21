@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="264" viewBox="0 0 1200 264" role="img" aria-labelledby="v12-title v12-desc">
+  <title id="v12-title">SP TANG — Follow on X (@sptang2027)</title>
+  <desc id="v12-desc">An ultra-clean asymmetric 1960s retro-futurist clickable header for SP TANG featuring superscript split folded burnt-orange S-P tiles perched at the upper-left of the commanding four-tile blue folded TANG emblem, centered tagline, borderless clickable X follow cue, silver-to-powder-blue gradient with orbital radar arcs, and brushed-aluminum oscilloscope console.</desc>
+
+  <defs>
+    <linearGradient id="v12-paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAFBFD"/>
+      <stop offset="48%" stop-color="#EFF4FA"/>
+      <stop offset="82%" stop-color="#DFEAF5"/>
+      <stop offset="100%" stop-color="#CFE0F1"/>
+    </linearGradient>
+    <radialGradient id="v12-glow-right" cx="76%" cy="54%" r="48%">
+      <stop offset="0%" stop-color="#9CC2E4" stop-opacity="0.46"/>
+      <stop offset="55%" stop-color="#C8DDF0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FAFBFD" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="v12-glow-center" cx="52%" cy="46%" r="34%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#EFF4FA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="v12-chassis" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7FAFD"/>
+      <stop offset="100%" stop-color="#D7E2EE"/>
+    </linearGradient>
+    <linearGradient id="v12-crt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#174464"/>
+      <stop offset="100%" stop-color="#0B253A"/>
+    </linearGradient>
+    <filter id="v12-shadow" x="-10%" y="-10%" width="124%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#102940" flood-opacity="0.13"/>
+    </filter>
+    <filter id="v12-sp-shadow" x="-15%" y="-15%" width="140%" height="145%">
+      <feDropShadow dx="0" dy="4" stdDeviation="3.5" flood-color="#102438" flood-opacity="0.22"/>
+    </filter>
+    <clipPath id="v12-clip">
+      <rect width="1200" height="264" rx="18"/>
+    </clipPath>
+    <clipPath id="v12-crt-clip">
+      <rect x="18" y="18" width="302" height="108" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#v12-clip)">
+    <rect width="1200" height="264" fill="url(#v12-paper)"/>
+    <rect width="1200" height="264" fill="url(#v12-glow-right)"/>
+    <rect width="1200" height="264" fill="url(#v12-glow-center)"/>
+
+    <!-- Center Bridging Aerospace Motifs -->
+    <g opacity="0.88">
+      <circle cx="718" cy="148" r="118" fill="none" stroke="#9BBAD6" stroke-width="1.2" stroke-opacity="0.52"/>
+      <circle cx="718" cy="148" r="168" fill="none" stroke="#AEC7DE" stroke-width="1.1" stroke-dasharray="5 7" stroke-opacity="0.55"/>
+      <circle cx="718" cy="148" r="224" fill="none" stroke="#C1D5E7" stroke-width="1" stroke-opacity="0.48"/>
+
+      <polygon points="586,0 662,0 566,264 490,264" fill="#B5CFE6" fill-opacity="0.18"/>
+      <line x1="586" y1="0" x2="490" y2="264" stroke="#96B8D6" stroke-width="1.1" stroke-opacity="0.45"/>
+
+      <path d="M 488 128 C 572 108, 646 96, 758 114" fill="none" stroke="#6392B8" stroke-width="1.4" stroke-opacity="0.55"/>
+      <path d="M 488 136 C 580 150, 658 154, 760 138" fill="none" stroke="#E8562A" stroke-width="1.2" stroke-dasharray="3 6" stroke-opacity="0.55"/>
+
+      <circle cx="614" cy="107" r="4" fill="#E8562A"/>
+      <circle cx="614" cy="107" r="9.5" fill="none" stroke="#E8562A" stroke-width="1.1" stroke-opacity="0.45"/>
+      <circle cx="666" cy="150" r="3.2" fill="#1A4971" fill-opacity="0.72"/>
+      <circle cx="564" cy="196" r="2.6" fill="#6392B8" fill-opacity="0.65"/>
+
+      <path d="M690 56 L693 64 L701 67 L693 70 L690 78 L687 70 L679 67 L687 64 Z" fill="#E8562A"/>
+      <path d="M582 52 L584 57.5 L589.5 59.5 L584 61.5 L582 67 L580 61.5 L574.5 59.5 L580 57.5 Z" fill="#1A4971" fill-opacity="0.65"/>
+
+      <g fill="#6392B8" fill-opacity="0.34">
+        <circle cx="572" cy="218" r="2"/><circle cx="584" cy="218" r="2"/><circle cx="596" cy="218" r="2"/><circle cx="608" cy="218" r="2"/><circle cx="620" cy="218" r="2"/>
+        <circle cx="584" cy="229" r="2"/><circle cx="596" cy="229" r="2"/><circle cx="620" cy="229" r="2"/>
+        <circle cx="572" cy="240" r="2"/><circle cx="608" cy="240" r="2"/><circle cx="620" cy="240" r="2"/>
+      </g>
+    </g>
+
+    <!-- Clean top color rail -->
+    <rect x="0" y="0" width="1200" height="5" fill="#1A4971"/>
+    <rect x="0" y="0" width="192" height="5" fill="#E8562A"/>
+
+    <!-- LEFT BRAND CLUSTER (Shifted inward to x=96 for generous breathing room!) -->
+    <g transform="translate(96 20)">
+      <!-- Commanding Large 4-Tile Blue Folded T A N G ("折线的糖") -->
+      <g transform="translate(46 34) scale(1.06)">
+        <polygon points="5,20 84,5 163,20 242,5 321,20 321,106 242,91 163,106 84,91 5,106" fill="#102438" fill-opacity="0.10"/>
+        <polygon points="0,15 79,0 79,88 0,103" fill="#1A4971"/>
+        <polygon points="79,0 158,15 158,103 79,88" fill="#6392B8"/>
+        <polygon points="158,15 237,0 237,88 158,103" fill="#1A4971"/>
+        <polygon points="237,0 316,15 316,103 237,88" fill="#6392B8"/>
+
+        <line x1="79" y1="0" x2="79" y2="88" stroke="#0E2940" stroke-opacity="0.30" stroke-width="1.2"/>
+        <line x1="158" y1="15" x2="158" y2="103" stroke="#0E2940" stroke-opacity="0.30" stroke-width="1.2"/>
+        <line x1="237" y1="0" x2="237" y2="88" stroke="#0E2940" stroke-opacity="0.30" stroke-width="1.2"/>
+
+        <g transform="translate(39.5 54) scale(1.28) rotate(-7)">
+          <path d="M-15,-18 H15 V-9 H5 V20 H-5 V-9 H-15 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round"/>
+        </g>
+        <g transform="translate(118.5 53) scale(1.28) rotate(6)">
+          <path d="M-4,-19 H4 L17,19 H7 L4,10 H-4 L-7,19 H-17 Z M-2,2 H2 L0,-8 Z" fill="#FFFFFF" fill-rule="evenodd" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round"/>
+        </g>
+        <g transform="translate(197.5 54) scale(1.28) rotate(-6)">
+          <path d="M-14,19 V-18 H-5 L6,3 V-18 H14 V19 H5 L-6,-2 V19 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.9" stroke-linejoin="round"/>
+        </g>
+        <g transform="translate(276.5 53) scale(1.28) rotate(6)">
+          <path d="M13,-10 C10,-16 5,-19 -1,-19 C-11,-19 -17,-11 -17,0 C-17,12 -11,20 0,20 C8,20 14,16 16,10 V-1 H0 V7 H7 V9 C6,11 3,12 0,12 C-5,12 -8,7 -8,0 C-8,-7 -5,-11 0,-11 C4,-11 6,-9 8,-6 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.7" stroke-linejoin="round"/>
+        </g>
+      </g>
+
+      <!-- Superscript Split 2-Tile Folded Burnt-Orange S P perched artfully at upper-left shoulder of TANG! -->
+      <g transform="translate(6 2) scale(0.50)" filter="url(#v12-sp-shadow)">
+        <polygon points="0,15 79,0 79,88 0,103" fill="#D94A20"/>
+        <polygon points="79,0 158,15 158,103 79,88" fill="#F0784C"/>
+        <line x1="79" y1="0" x2="79" y2="88" stroke="#8C280B" stroke-opacity="0.34" stroke-width="1.6"/>
+        <g transform="translate(39.5 52) rotate(-7)">
+          <text x="0" y="19" text-anchor="middle" fill="#FFFFFF" font-family="Avenir Next, Helvetica Neue, Arial Black, sans-serif" font-size="56" font-weight="900">S</text>
+        </g>
+        <g transform="translate(118.5 52) rotate(6)">
+          <text x="0" y="19" text-anchor="middle" fill="#FFFFFF" font-family="Avenir Next, Helvetica Neue, Arial Black, sans-serif" font-size="56" font-weight="900">P</text>
+        </g>
+      </g>
+
+      <!-- Centered sleek tagline directly underneath SP TANG visual center (x = 214) -->
+      <text x="214" y="176" text-anchor="middle" fill="#243F5A" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" font-weight="700" letter-spacing="0.3">Learn. Automate. Create.</text>
+
+      <!-- Borderless Clickable X Action Cue (NO rectangle border! Centered cleanly under tagline at x = 214) -->
+      <g transform="translate(96 196)">
+        <!-- Crisp dark rounded X badge -->
+        <rect x="0" y="0" width="24" height="24" rx="6" fill="#111C28"/>
+        <g transform="translate(5.6 5.8) scale(0.215)">
+          <path d="M2 0h18.2l14.9 20.1L51.8 0H59L38.3 25.8 59 57H40.8L24.7 35.4 7.2 57H0l21.5-26.8L2 0zm14.3 7.2L45 50h7.1L23.5 7.2h-7.2z" fill="#FFFFFF"/>
+        </g>
+        <text x="34" y="17.5" fill="#132536" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700" letter-spacing="-0.1">@sptang2027</text>
+        <circle cx="151" cy="12" r="2.2" fill="#9BB2C7"/>
+        <text x="163" y="17" fill="#E8562A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="0.9">FOLLOW ↗</text>
+      </g>
+    </g>
+
+    <!-- RIGHT ASYMMETRIC VISUAL ANCHOR: Brushed-Aluminum Braun Oscilloscope Console -->
+    <g id="aero-console" transform="translate(768 36) rotate(-2)" filter="url(#v12-shadow)">
+      <rect x="0" y="0" width="338" height="198" rx="18" fill="url(#v12-chassis)" stroke="#B0C2D5" stroke-width="1.5"/>
+      <line x1="18" y1="2" x2="320" y2="2" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="1.5"/>
+
+      <rect x="18" y="18" width="302" height="108" rx="12" fill="url(#v12-crt)" stroke="#5C8BB0" stroke-width="2"/>
+
+      <g clip-path="url(#v12-crt-clip)">
+        <line x1="18" y1="73" x2="320" y2="73" stroke="#85B8DC" stroke-opacity="0.18" stroke-width="1"/>
+        <path d="M34 73 L68 73 L80 59 L90 87 L104 45 L118 94 L132 65 L144 73 L182 73 L194 58 L206 89 L218 50 L230 82 L242 73 L304 73" fill="none" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="32" y="40" fill="#FAF8EE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.2">SIG · 1960-S</text>
+        <text x="32" y="112" fill="#B5D6EC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.0">SYS · ONLINE · UTC+8</text>
+      </g>
+
+      <g transform="translate(20 140)">
+        <g fill="#60758B" fill-opacity="0.72">
+          <rect x="0" y="6" width="42" height="3" rx="1.5"/>
+          <rect x="0" y="13.5" width="42" height="3" rx="1.5"/>
+          <rect x="0" y="21" width="42" height="3" rx="1.5"/>
+          <rect x="0" y="28.5" width="42" height="3" rx="1.5"/>
+          <rect x="0" y="36" width="42" height="3" rx="1.5"/>
+        </g>
+
+        <circle cx="76" cy="22" r="12.5" fill="#E8562A" stroke="#BA3A14" stroke-width="1.4"/>
+        <circle cx="72" cy="18" r="3" fill="#FCA58A" fill-opacity="0.65"/>
+
+        <g transform="translate(136 22)">
+          <circle cx="0" cy="0" r="18" fill="#FFFFFF" stroke="#92A6BC" stroke-width="1.5"/>
+          <circle cx="0" cy="0" r="11.5" fill="#E6EDF4" stroke="#B7C6D6" stroke-width="1"/>
+          <line x1="0" y1="-9.5" x2="6" y2="-3" stroke="#1A4971" stroke-width="2" stroke-linecap="round"/>
+        </g>
+        <g transform="translate(194 22)">
+          <circle cx="0" cy="0" r="18" fill="#FFFFFF" stroke="#92A6BC" stroke-width="1.5"/>
+          <circle cx="0" cy="0" r="11.5" fill="#E6EDF4" stroke="#B7C6D6" stroke-width="1"/>
+          <line x1="-6.5" y1="-6.5" x2="0" y2="0" stroke="#6392B8" stroke-width="2" stroke-linecap="round"/>
+        </g>
+
+        <rect x="236" y="8" width="60" height="28" rx="6" fill="#1A4971"/>
+        <text x="266" y="27" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="0.8">SPT-60</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="262" rx="17" fill="none" stroke="#C0D0E0" stroke-width="1.6"/>
+</svg>
