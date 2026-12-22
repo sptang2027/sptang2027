@@ -50,7 +50,7 @@
   <tr>
     <td width="34%">
       <a href="https://feidao.sptang.uno">
-        <img src="./assets/readme/feidao-cover.jpg" width="100%" alt="《小李飞刀》国风水墨连载漫画封面">
+        <img src="./assets/readme/feidao-cover-16x9.jpg" width="100%" alt="《小李飞刀》国风水墨连载漫画封面">
       </a>
     </td>
     <td width="66%" valign="middle">
