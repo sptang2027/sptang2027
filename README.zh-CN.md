@@ -20,19 +20,19 @@
 
 ### My Products
 
-星标最高项目置顶，随后是按真实使用顺序层层递进的 4 件套工具链（前两件专注 Antigravity 基础打通与日常界面中枢，从 `agy-plus` 往后三件构成面向更多 AI Agent 的通用效率体系）：
+多 Agent 系统与模块化效率插件，每个工具均可独立按需使用，也能按使用场景自由组合：
 
 <p align="center">
-  <img src="./assets/readme/toolchain-map.zh-CN.svg" width="100%" alt="AI Agent 递进工具链：Antigravity 专属基础（agy-region-unblock、agy-plus）→ 通用 AI Agent 三件套（agy-plus、agent-finder、seen-it）">
+  <img src="./assets/readme/toolchain-map.zh-CN.svg" width="100%" alt="模块化 AI Agent 工具链：Antigravity 专项（agy-region-unblock、agy-plus）与 AI Agent 效率套件（agy-plus、agent-finder、seen-it）">
 </p>
 
-| 产品 | 定位与递进 | 核心能力与亮点 | Stars |
+| 产品 | 定位 | 核心功能 | Stars |
 | --- | :---: | --- | :---: |
-| [**spt-lifeos**](https://github.com/sptang2027/spt-lifeos) | 多 Agent 系统 | **会自我进化的 AI 第二大脑操作系统**——五层架构、10 个协同 Agent、纯 Markdown 下载即用。 | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-lifeos?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-lifeos/stargazers) |
-| [**agy-region-unblock**](https://github.com/sptang2027/agy-region-unblock) | `Step 0`<br>Antigravity 专属 | **免 TUN 代理分流与地区解锁套件（`403`/`400`）**——macOS + Clash Verge Rev，支持交给 AI 自动施工，内置 `agy-check` 并发体检与免费 WARP 干净出口兜底（省 60%–80% 流量）。 | [![Stars](https://img.shields.io/github/stars/sptang2027/agy-region-unblock?style=flat&color=2474CC&label=Stars)](https://github.com/sptang2027/agy-region-unblock/stargazers) |
-| [**agy-plus**](https://github.com/sptang2027/agy-plus) | `Step 1`<br>Antigravity → 通用演进 | **日常界面与状态中枢（零改包零依赖）**——中英实时秒切（3,000+ 词库）、额度与上下文双环监测及 `/compact` 智能提醒、AI 长文零遮挡划词与语音批注（批注等能力规划拓展至更多 Agent）。 | [![Stars](https://img.shields.io/github/stars/sptang2027/agy-plus?style=flat&color=2474CC&label=Stars)](https://github.com/sptang2027/agy-plus/stargazers) |
-| [**agent-finder**](https://github.com/sptang2027/agent-finder) | `Step 2`<br>通用三件套 | **给「人」回溯原话**——时间线导航与同项目跨对话全文检索，毫秒定位历史讨论原话（Antigravity Desktop 首发，持续兼容更多 AI Coding Agent）。 | [![Stars](https://img.shields.io/github/stars/sptang2027/agent-finder?style=flat&color=DD4F22&label=Stars)](https://github.com/sptang2027/agent-finder/stargazers) |
-| [**seen-it**](https://github.com/sptang2027/seen-it) | `Step 3`<br>通用三件套 | **给「AI」省外部资料额度**——本地记住看过的视频、文章与仓库，自动防重读省 Token、视频缺口精准续看，并支持跨项目与跨 Agent 共享公开记忆。 | [![Stars](https://img.shields.io/github/stars/sptang2027/seen-it?style=flat&color=DD4F22&label=Stars)](https://github.com/sptang2027/seen-it/stargazers) |
+| [**spt-lifeos**](https://github.com/sptang2027/spt-lifeos) | 第二大脑 | **会自我进化的 AI 第二大脑操作系统**——五层架构、10 个协同 Agent、纯 Markdown 下载即用。 | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-lifeos?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-lifeos/stargazers) |
+| [**agy-region-unblock**](https://github.com/sptang2027/agy-region-unblock) | Antigravity | **免 TUN 代理分流与地区解锁套件（`403`/`400`）**——macOS + Clash Verge Rev，支持交给 AI 自动配置，内置 `agy-check` 并发体检与免费 WARP 干净出口兜底（省 60%–80% 流量）。 | [![Stars](https://img.shields.io/github/stars/sptang2027/agy-region-unblock?style=flat&color=2474CC&label=Stars)](https://github.com/sptang2027/agy-region-unblock/stargazers) |
+| [**agy-plus**](https://github.com/sptang2027/agy-plus) | Antigravity · 中枢 | **日常界面与状态中枢（零改包零依赖）**——中英实时秒切（3,000+ 词库）、额度与上下文双环监测及 `/compact` 智能提醒、AI 长文零遮挡划词与语音批注。 | [![Stars](https://img.shields.io/github/stars/sptang2027/agy-plus?style=flat&color=2474CC&label=Stars)](https://github.com/sptang2027/agy-plus/stargazers) |
+| [**agent-finder**](https://github.com/sptang2027/agent-finder) | 效率套件 | **给「人」回溯原话**——时间线导航与同项目跨对话全文检索，毫秒定位历史讨论原话。 | [![Stars](https://img.shields.io/github/stars/sptang2027/agent-finder?style=flat&color=DD4F22&label=Stars)](https://github.com/sptang2027/agent-finder/stargazers) |
+| [**seen-it**](https://github.com/sptang2027/seen-it) | 效率套件 | **给「AI」省外部资料额度**——本地记住看过的视频、文章与仓库，自动防重读省 Token、视频缺口精准续看，支持跨项目共享公开记忆。 | [![Stars](https://img.shields.io/github/stars/sptang2027/seen-it?style=flat&color=DD4F22&label=Stars)](https://github.com/sptang2027/seen-it/stargazers) |
 
 ### Agent Skills
 
@@ -70,7 +70,7 @@
     </td>
     <td width="66%" valign="middle">
       <strong>Hollywood Cut · 好莱坞片场幕后合影</strong><br><br>
-      早期 Web 作品展示站（源码私有，无后端云端存储、轻量即用，支持自带 API Key 试玩）→ 现已升级为开源 Agent Skill。<br><br>
+      电影片场探班合影在线体验站——轻量免注册即用（不带云端存储），支持自带 API Key 在线试玩，也提供开源 Agent Skill 直接装进本地复用。<br><br>
       <a href="https://hollycut.sptang.uno"><strong>在线展厅 ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/sptang2027/spt-hollycut"><strong>开源 Skill (spt-hollycut) ↗</strong></a>
     </td>
   </tr>
@@ -85,7 +85,7 @@
     </td>
     <td width="66%" valign="middle">
       <strong>MixStar · 电影同框剧照工坊</strong><br><br>
-      早期全栈 Web 作品展示站（仍保留完整后端、联网搜片与云端影库 <code>My Cinema</code>，源码私有，支持自带 API Key 试玩）→ 现已升级为开源 Agent Skill。<br><br>
+      全栈 AI 电影同框剧照体验站——保留联网搜片选角与云端影库 <code>My Cinema</code>，支持自带 API Key 在线试玩，也提供开源 Agent Skill 在本地零门槛使用。<br><br>
       <a href="https://mixstar-online.vercel.app"><strong>在线展厅 ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/sptang2027/spt-mixstar"><strong>开源 Skill (spt-mixstar) ↗</strong></a>
     </td>
   </tr>

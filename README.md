@@ -20,19 +20,19 @@
 
 ### My Products
 
-Ordered by Stars first, followed by a progressive 4-step workflow toolchain — starting with Antigravity dedicated foundations and expanding into a cross-agent efficiency suite:
+Multi-agent systems and modular productivity tools — each works standalone or together as a seamless workflow:
 
 <p align="center">
-  <img src="./assets/readme/toolchain-map.svg" width="100%" alt="Progressive AI Agent Toolchain: Antigravity Dedicated (agy-region-unblock, agy-plus) → Cross-Agent Suite (agy-plus, agent-finder, seen-it)">
+  <img src="./assets/readme/toolchain-map.svg" width="100%" alt="Modular AI Agent Toolchain: Antigravity (agy-region-unblock, agy-plus) & AI Agent Workflow Suite (agy-plus, agent-finder, seen-it)">
 </p>
 
-| Product | Scope | Highlights | Stars |
+| Product | Category | What it does | Stars |
 | --- | :---: | --- | :---: |
-| [**spt-lifeos**](https://github.com/sptang2027/spt-lifeos) | Multi-Agent OS | **Self-evolving AI second brain & PKM operating system** — 5-layer architecture, 10 cooperating agents, pure Markdown ready out of the box. | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-lifeos?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-lifeos/stargazers) |
-| [**agy-region-unblock**](https://github.com/sptang2027/agy-region-unblock) | `Step 0`<br>Antigravity | **No-TUN proxy routing & region-unlock kit (`403`/`400`)** on macOS + Clash Verge Rev — concurrent node checks (`agy-check`), clean-IP Cloudflare WARP fallback, and 60%–80% traffic savings. | [![Stars](https://img.shields.io/github/stars/sptang2027/agy-region-unblock?style=flat&color=2474CC&label=Stars)](https://github.com/sptang2027/agy-region-unblock/stargazers) |
-| [**agy-plus**](https://github.com/sptang2027/agy-plus) | `Step 1`<br>Antigravity → Suite | **Daily UI & status hub (zero-patch, zero-dependency)** — live EN/ZH switcher (3,000+ terms), dual-ring quota / context monitor with smart `/compact` alerts, and non-blocking inline + voice annotations (annotation flow planned for more agents). | [![Stars](https://img.shields.io/github/stars/sptang2027/agy-plus?style=flat&color=2474CC&label=Stars)](https://github.com/sptang2027/agy-plus/stargazers) |
-| [**agent-finder**](https://github.com/sptang2027/agent-finder) | `Step 2`<br>Cross-Agent Suite | **For Humans · Recall exact quotes** — timeline navigation and cross-conversation full-text search across the same project (Antigravity Desktop first, built to expand across AI coding agents). | [![Stars](https://img.shields.io/github/stars/sptang2027/agent-finder?style=flat&color=DD4F22&label=Stars)](https://github.com/sptang2027/agent-finder/stargazers) |
-| [**seen-it**](https://github.com/sptang2027/seen-it) | `Step 3`<br>Cross-Agent Suite | **For AI · Save external context tokens** — local memory for watched videos, articles, and repos; skips re-fetching duplicate links, fills video timestamp gaps only, and shares public memory across projects & agents. | [![Stars](https://img.shields.io/github/stars/sptang2027/seen-it?style=flat&color=DD4F22&label=Stars)](https://github.com/sptang2027/seen-it/stargazers) |
+| [**spt-lifeos**](https://github.com/sptang2027/spt-lifeos) | Second Brain | **Self-evolving multi-agent AI second brain & PKM operating system** — 5-layer architecture, 10 cooperating agents, pure Markdown ready out of the box. | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-lifeos?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-lifeos/stargazers) |
+| [**agy-region-unblock**](https://github.com/sptang2027/agy-region-unblock) | Antigravity | **No-TUN proxy routing & region-unlock kit (`403`/`400`)** on macOS + Clash Verge Rev — concurrent node checks (`agy-check`), clean-IP Cloudflare WARP fallback, and 60%–80% traffic savings. | [![Stars](https://img.shields.io/github/stars/sptang2027/agy-region-unblock?style=flat&color=2474CC&label=Stars)](https://github.com/sptang2027/agy-region-unblock/stargazers) |
+| [**agy-plus**](https://github.com/sptang2027/agy-plus) | Antigravity · Hub | **Daily UI & status hub (zero-patch, zero-dependency)** — live EN/ZH switcher (3,000+ terms), dual-ring quota / context monitor with smart `/compact` alerts, and non-blocking inline + voice annotations. | [![Stars](https://img.shields.io/github/stars/sptang2027/agy-plus?style=flat&color=2474CC&label=Stars)](https://github.com/sptang2027/agy-plus/stargazers) |
+| [**agent-finder**](https://github.com/sptang2027/agent-finder) | Workflow Suite | **For Humans · Recall exact quotes** — timeline navigation and cross-conversation full-text search across the same project. | [![Stars](https://img.shields.io/github/stars/sptang2027/agent-finder?style=flat&color=DD4F22&label=Stars)](https://github.com/sptang2027/agent-finder/stargazers) |
+| [**seen-it**](https://github.com/sptang2027/seen-it) | Workflow Suite | **For AI · Save external context tokens** — local memory for watched videos, articles, and repos; skips re-fetching duplicate links, fills video timestamp gaps only, and shares public memory across projects. | [![Stars](https://img.shields.io/github/stars/sptang2027/seen-it?style=flat&color=DD4F22&label=Stars)](https://github.com/sptang2027/seen-it/stargazers) |
 
 ### Agent Skills
 
@@ -70,7 +70,7 @@ Reusable, model-agnostic Agent Skills compatible with Antigravity, Claude Code, 
     </td>
     <td width="66%" valign="middle">
       <strong>Hollywood Cut · Behind-the-Scenes Set Photo Studio</strong><br><br>
-      Early Web app archive (closed-source UI showcase, lightweight stateless without cloud storage — try with your own API key) → now evolved into open-source Agent Skill.<br><br>
+      Interactive online showcase for generating candid Hollywood behind-the-scenes set photos — try directly with your own API key (lightweight, stateless without cloud storage) or install the open-source Agent Skill.<br><br>
       <a href="https://hollycut.sptang.uno"><strong>Live Showcase ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/sptang2027/spt-hollycut"><strong>Open-Source Skill (spt-hollycut) ↗</strong></a>
     </td>
   </tr>
@@ -85,7 +85,7 @@ Reusable, model-agnostic Agent Skills compatible with Antigravity, Claude Code, 
     </td>
     <td width="66%" valign="middle">
       <strong>MixStar · AI Cinema Co-Star Studio</strong><br><br>
-      Early full-stack Web app archive (retains live backend, film lookup &amp; cloud <code>My Cinema</code> gallery; closed-source UI with BYOK trial) → now evolved into open-source Agent Skill.<br><br>
+      Full-stack AI cinema co-star web studio with live film &amp; cast search and cloud <code>My Cinema</code> gallery — try online with your own API key or install the open-source Agent Skill.<br><br>
       <a href="https://mixstar-online.vercel.app"><strong>Live Showcase ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/sptang2027/spt-mixstar"><strong>Open-Source Skill (spt-mixstar) ↗</strong></a>
     </td>
   </tr>
