@@ -18,31 +18,75 @@
 
 ---
 
-### AI Agent
+### My Products
 
-Actively maintained multi-agent systems, desktop enhancement suites, and reusable Agent Skills:
+Ordered by Stars first, followed by a progressive 4-step workflow toolchain — starting with Antigravity dedicated foundations and expanding into a cross-agent efficiency suite:
 
-| Project | Highlights | Stars |
+<p align="center">
+  <img src="./assets/readme/toolchain-map.svg" width="100%" alt="Progressive AI Agent Toolchain: Antigravity Dedicated (agy-region-unblock, agy-plus) → Cross-Agent Suite (agy-plus, agent-finder, seen-it)">
+</p>
+
+| Product | Scope | Highlights | Stars |
+| --- | :---: | --- | :---: |
+| [**spt-lifeos**](https://github.com/sptang2027/spt-lifeos) | Multi-Agent OS | **Self-evolving AI second brain & PKM operating system** — 5-layer architecture, 10 cooperating agents, pure Markdown ready out of the box. | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-lifeos?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-lifeos/stargazers) |
+| [**agy-region-unblock**](https://github.com/sptang2027/agy-region-unblock) | `Step 0`<br>Antigravity | **No-TUN proxy routing & region-unlock kit (`403`/`400`)** on macOS + Clash Verge Rev — concurrent node checks (`agy-check`), clean-IP Cloudflare WARP fallback, and 60%–80% traffic savings. | [![Stars](https://img.shields.io/github/stars/sptang2027/agy-region-unblock?style=flat&color=2474CC&label=Stars)](https://github.com/sptang2027/agy-region-unblock/stargazers) |
+| [**agy-plus**](https://github.com/sptang2027/agy-plus) | `Step 1`<br>Antigravity → Suite | **Daily UI & status hub (zero-patch, zero-dependency)** — live EN/ZH switcher (3,000+ terms), dual-ring quota / context monitor with smart `/compact` alerts, and non-blocking inline + voice annotations (annotation flow planned for more agents). | [![Stars](https://img.shields.io/github/stars/sptang2027/agy-plus?style=flat&color=2474CC&label=Stars)](https://github.com/sptang2027/agy-plus/stargazers) |
+| [**agent-finder**](https://github.com/sptang2027/agent-finder) | `Step 2`<br>Cross-Agent Suite | **For Humans · Recall exact quotes** — timeline navigation and cross-conversation full-text search across the same project (Antigravity Desktop first, built to expand across AI coding agents). | [![Stars](https://img.shields.io/github/stars/sptang2027/agent-finder?style=flat&color=DD4F22&label=Stars)](https://github.com/sptang2027/agent-finder/stargazers) |
+| [**seen-it**](https://github.com/sptang2027/seen-it) | `Step 3`<br>Cross-Agent Suite | **For AI · Save external context tokens** — local memory for watched videos, articles, and repos; skips re-fetching duplicate links, fills video timestamp gaps only, and shares public memory across projects & agents. | [![Stars](https://img.shields.io/github/stars/sptang2027/seen-it?style=flat&color=DD4F22&label=Stars)](https://github.com/sptang2027/seen-it/stargazers) |
+
+### Agent Skills
+
+Reusable, model-agnostic Agent Skills compatible with Antigravity, Claude Code, Codex, and Cursor:
+
+| Skill | Highlights | Stars |
 | --- | --- | :---: |
-| [**spt-lifeos**](https://github.com/sptang2027/spt-lifeos) | **Self-evolving multi-agent AI second brain & PKM operating system** — 5-layer architecture, 10 cooperating agents, pure Markdown ready out of the box. | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-lifeos?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-lifeos/stargazers) |
-| [**agy-plus**](https://github.com/sptang2027/agy-plus) | **Zero-patch, zero-dependency enhancement suite for Google Antigravity 2.0 (App, IDE & Swarm)** — Apple Liquid Glass magnetic EN/ZH live switcher (3,000+ terms), dual-ring real-time quota / context / API spend monitor with smart `/compact` alerts, non-blocking inline & native-voice side-drawer annotations (80%+ token savings), and event-driven self-healing across official updates. | [![Stars](https://img.shields.io/github/stars/sptang2027/agy-plus?style=flat&color=E8562A&label=Stars)](https://github.com/sptang2027/agy-plus/stargazers) |
-| [**agy-region-unblock**](https://github.com/sptang2027/agy-region-unblock) | **Multi-Agent No-TUN proxy routing & region-unlock kit (`403`/`400`)** for Antigravity, Claude Code & Codex on macOS + Clash Verge Rev — executable end-to-end by any local AI Agent, featuring concurrent node health checks (`agy-check`), personal free Cloudflare WARP clean-IP fallback, and rule-mode routing cutting proxy traffic by 60%–80%. | [![Stars](https://img.shields.io/github/stars/sptang2027/agy-region-unblock?style=flat&color=E8562A&label=Stars)](https://github.com/sptang2027/agy-region-unblock/stargazers) |
-| [**wuxia-skill**](https://github.com/sptang2027/wuxia-skill) | Chinese ink-brush martial arts comic creation Agent Skill for classic wuxia scenes and storyboards. | [![Stars](https://img.shields.io/github/stars/sptang2027/wuxia-skill?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/wuxia-skill/stargazers) |
-| [**spt-mixstar**](https://github.com/sptang2027/spt-mixstar) | Cinema co-star portrait & 3-view costume sheet Agent Skill with built-in anti-hallucination scene verification. | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-mixstar?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-mixstar/stargazers) |
+| [**wuxia-skill**](https://github.com/sptang2027/wuxia-skill) | Chinese ink-brush martial arts comic creation Skill for classic wuxia scenes and storyboards. | [![Stars](https://img.shields.io/github/stars/sptang2027/wuxia-skill?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/wuxia-skill/stargazers) |
+| [**spt-hollycut**](https://github.com/sptang2027/spt-hollycut) | Behind-the-scenes Hollywood movie set photo Skill — locks face & wardrobe with realistic camera/rig crew details and Kodak 500T film grain. | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-hollycut?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-hollycut/stargazers) |
+| [**spt-mixstar**](https://github.com/sptang2027/spt-mixstar) | Cinema co-star portrait & 3-view costume sheet Skill — built-in cast/scene fact verification, Retake, Refine, and 9:16 turnaround sheets. | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-mixstar?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-mixstar/stargazers) |
 
 ### Live Works
 
 <table>
   <tr>
-    <td width="30%">
+    <td width="34%">
       <a href="https://feidao.sptang.uno">
         <img src="./assets/readme/feidao-cover.jpg" width="100%" alt="Feidao Comic (《小李飞刀》水墨连载漫画)">
       </a>
     </td>
-    <td width="70%" valign="middle">
+    <td width="66%" valign="middle">
       <strong>Feidao Comic (《小李飞刀》水墨连载漫画)</strong><br><br>
       Interactive Chinese ink-brush wuxia web comic faithful to Gu Long's classic text, powered by custom AI visual consistency workflows (Chapters 1–11 live).<br><br>
       <a href="https://feidao.sptang.uno"><strong>Read online at feidao.sptang.uno ↗</strong></a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="34%">
+      <a href="https://hollycut.sptang.uno">
+        <img src="./assets/readme/hollycut-cover.jpg" width="100%" alt="Hollywood Cut (hollycut.sptang.uno)">
+      </a>
+    </td>
+    <td width="66%" valign="middle">
+      <strong>Hollywood Cut · Behind-the-Scenes Set Photo Studio</strong><br><br>
+      Early Web app archive (closed-source UI showcase, lightweight stateless without cloud storage — try with your own API key) → now evolved into open-source Agent Skill.<br><br>
+      <a href="https://hollycut.sptang.uno"><strong>Live Showcase ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/sptang2027/spt-hollycut"><strong>Open-Source Skill (spt-hollycut) ↗</strong></a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="34%">
+      <a href="https://mixstar-online.vercel.app">
+        <img src="./assets/readme/mixstar-cover.jpg" width="100%" alt="MixStar (mixstar-online.vercel.app)">
+      </a>
+    </td>
+    <td width="66%" valign="middle">
+      <strong>MixStar · AI Cinema Co-Star Studio</strong><br><br>
+      Early full-stack Web app archive (retains live backend, film lookup &amp; cloud <code>My Cinema</code> gallery; closed-source UI with BYOK trial) → now evolved into open-source Agent Skill.<br><br>
+      <a href="https://mixstar-online.vercel.app"><strong>Live Showcase ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/sptang2027/spt-mixstar"><strong>Open-Source Skill (spt-mixstar) ↗</strong></a>
     </td>
   </tr>
 </table>
