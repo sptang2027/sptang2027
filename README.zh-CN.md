@@ -42,7 +42,7 @@
 | --- | --- | :---: |
 | [**wuxia-skill**](https://github.com/sptang2027/wuxia-skill) | 国风水墨武侠漫画创作 Skill，一句话生成经典武侠场景与连环画分镜。 | [![Stars](https://img.shields.io/github/stars/sptang2027/wuxia-skill?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/wuxia-skill/stargazers) |
 | [**spt-hollycut**](https://github.com/sptang2027/spt-hollycut) | 好莱坞电影片场幕后探班合影 Skill——强锁原脸原衣，自动融合片场摇臂/灯光与胶片质感。 | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-hollycut?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-hollycut/stargazers) |
-| [**spt-mixstar**](https://github.com/sptang2027/spt-mixstar) | 经典电影同框剧照与三视角定妆设定图 Skill——内置反幻觉剧情核验、单镜重拍与导演精修。 | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-mixstar?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-mixstar/stargazers) |
+| [**spt-mixstar**](https://github.com/sptang2027/spt-mixstar) | 上传一张照片，真正“参演”经典电影——自然融入真实剧情名场面、匹配年代戏服与胶片光影，和主角或冷门配角同场对戏；内置剧情核验、单镜重拍、导演精修与 9:16 三视角定妆设定图。 | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-mixstar?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-mixstar/stargazers) |
 
 ### Live Works
 
@@ -84,8 +84,8 @@
       </a>
     </td>
     <td width="66%" valign="middle">
-      <strong>MixStar · 电影同框剧照工坊</strong><br><br>
-      全栈 AI 电影同框剧照体验站——保留联网搜片选角与云端影库 <code>My Cinema</code>，支持自带 API Key 在线试玩，也提供开源 Agent Skill 在本地零门槛使用。<br><br>
+      <strong>MixStar · 电影“参演”体验工坊</strong><br><br>
+      上传一张人像，把自己自然放进经典电影的真实剧情现场——自动贴合原片年代戏服、布光与胶片质感，就像真的参与了这部电影的拍摄一样。保留联网搜片选角与云端影库 <code>My Cinema</code>，支持自带 API Key 在线试玩，也提供开源 Agent Skill 在本地零门槛创作。<br><br>
       <a href="https://mixstar-online.vercel.app"><strong>在线展厅 ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/sptang2027/spt-mixstar"><strong>开源 Skill (spt-mixstar) ↗</strong></a>
     </td>
   </tr>
@@ -134,4 +134,4 @@
 
 ---
 
-<sub>STATION SPT-60 · UTC+8 · <a href="https://github.com/sptang2027?tab=repositories">查看全部公开仓库 →</a></sub>
+<sub>STATION SPT-60 · UTC+8 · <a href="https://github.com/sptang2027?tab=repositories">查看全部公开仓库 →</a> · <a href="./llms.txt">llms.txt</a></sub>

@@ -42,7 +42,7 @@ Reusable, model-agnostic Agent Skills compatible with Antigravity, Claude Code, 
 | --- | --- | :---: |
 | [**wuxia-skill**](https://github.com/sptang2027/wuxia-skill) | Chinese ink-brush martial arts comic creation Skill for classic wuxia scenes and storyboards. | [![Stars](https://img.shields.io/github/stars/sptang2027/wuxia-skill?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/wuxia-skill/stargazers) |
 | [**spt-hollycut**](https://github.com/sptang2027/spt-hollycut) | Behind-the-scenes Hollywood movie set photo Skill — locks face & wardrobe with realistic camera/rig crew details and Kodak 500T film grain. | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-hollycut?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-hollycut/stargazers) |
-| [**spt-mixstar**](https://github.com/sptang2027/spt-mixstar) | Cinema co-star portrait & 3-view costume sheet Skill — built-in cast/scene fact verification, Retake, Refine, and 9:16 turnaround sheets. | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-mixstar?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-mixstar/stargazers) |
+| [**spt-mixstar**](https://github.com/sptang2027/spt-mixstar) | Upload one photo and step right into iconic movie scenes as if you were actually cast in the film — matches era-accurate costumes, lighting, and film grain alongside leads or cult supporting characters, with fact verification, Retake, Refine, and 9:16 3-view costume sheets. | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-mixstar?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-mixstar/stargazers) |
 
 ### Live Works
 
@@ -84,8 +84,8 @@ Reusable, model-agnostic Agent Skills compatible with Antigravity, Claude Code, 
       </a>
     </td>
     <td width="66%" valign="middle">
-      <strong>MixStar · AI Cinema Co-Star Studio</strong><br><br>
-      Full-stack AI cinema co-star web studio with live film &amp; cast search and cloud <code>My Cinema</code> gallery — try online with your own API key or install the open-source Agent Skill.<br><br>
+      <strong>MixStar · Step Into Classic Movie Scenes</strong><br><br>
+      Upload one portrait and place yourself directly inside real scenes from iconic films — matching period wardrobe, cinematography, and film grain so it looks and feels like you were actually cast in the movie. Features live film &amp; cast search and cloud <code>My Cinema</code> gallery; try online with your own API key or install the open-source Agent Skill.<br><br>
       <a href="https://mixstar-online.vercel.app"><strong>Live Showcase ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/sptang2027/spt-mixstar"><strong>Open-Source Skill (spt-mixstar) ↗</strong></a>
     </td>
   </tr>
@@ -134,4 +134,4 @@ Reusable, model-agnostic Agent Skills compatible with Antigravity, Claude Code, 
 
 ---
 
-<sub>STATION SPT-60 · UTC+8 · <a href="https://github.com/sptang2027?tab=repositories">Browse all public repositories →</a></sub>
+<sub>STATION SPT-60 · UTC+8 · <a href="https://github.com/sptang2027?tab=repositories">Browse all public repositories →</a> · <a href="./llms.txt">llms.txt</a></sub>

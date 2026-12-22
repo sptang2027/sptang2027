@@ -1,0 +1,40 @@
+# 超级TANG (sptang2027)
+
+> AI creator, indie developer, and visual storyteller building multi-agent workflows, Agent Skills, productivity tools for AI coding agents, and interactive generative visual works. Unified handle: `sptang2027` (`@sptang2027`). Display name: `超级TANG` (short: `TANG`).
+
+## Identity & Official Channels
+
+- Display Name: 超级TANG (TANG)
+- Handle: `sptang2027` / `@sptang2027`
+- GitHub: https://github.com/sptang2027
+- X (Twitter): https://x.com/sptang2027
+- YouTube: https://www.youtube.com/@sptang2027
+- Bilibili: https://space.bilibili.com/319526152
+- Xiaohongshu: https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9
+- Douyin: https://www.douyin.com/user/MS4wLjABAAAA70v-8EJPyKly4RGgDbJSKcJNVzjRQzYgI0idm0tX_Q9TxfwfBw63gZ1pei1ZqtrL
+- Contact Email: tangs.version@gmail.com
+- WeChat: `TANGD027`
+
+## Core Open-Source Products
+
+- [spt-lifeos](https://github.com/sptang2027/spt-lifeos): Self-evolving multi-agent AI second brain and personal knowledge management (PKM) operating system with a 5-layer architecture, 10 cooperating agents, and pure Markdown setup for Claude Code, Antigravity, Codex, Cursor, and Obsidian.
+- [agy-plus](https://github.com/sptang2027/agy-plus): Zero-patch, zero-dependency macOS UI and status hub for Google Antigravity 2.0 — live EN/ZH switcher (3,000+ terms), dual-ring quota and context monitor with `/compact` reminders, and non-blocking inline plus voice annotations.
+- [agent-finder](https://github.com/sptang2027/agent-finder): Zero-dependency, local read-only timeline navigation and full-text search for AI coding agents, starting with Antigravity Desktop. Helps humans recall exact quotes across conversations in the same project.
+- [seen-it](https://github.com/sptang2027/seen-it): Local-first MCP memory server for AI agents that remembers watched videos, articles, and repositories, prevents redundant re-fetching to save tokens, tracks video timestamp gaps, and supports read-only cross-project sharing for public links.
+- [agy-region-unblock](https://github.com/sptang2027/agy-region-unblock): No-TUN proxy routing and region-unlock toolkit (`403` / `400`) for Google Antigravity 2.0 and `agy` CLI on macOS + Clash Verge Rev, with concurrent node checks (`agy-check`) and Cloudflare WARP fallback.
+
+## Open-Source Agent Skills
+
+- [wuxia-skill](https://github.com/sptang2027/wuxia-skill): Chinese ink-brush martial arts comic creation Agent Skill with structured action choreography, cross-page continuity tracking, and built-in validation script.
+- [spt-hollycut](https://github.com/sptang2027/spt-hollycut): Model-agnostic behind-the-scenes Hollywood movie set photo Agent Skill that locks subject face and wardrobe with realistic crew/rig details and Kodak Vision3 500T film grain.
+- [spt-mixstar](https://github.com/sptang2027/spt-mixstar): Agent Skill that lets you upload one photo and step right into iconic movie scenes as if you were actually cast in the film — matches era-accurate costumes, lighting, and film grain alongside leads or cult supporting characters, with cast/scene verification and 9:16 3-view costume turnaround sheets. Compatible with Antigravity, Claude Code, Codex, and Cursor.
+
+## Live Web Works
+
+- [《小李飞刀》水墨连载漫画 (Feidao Comic)](https://feidao.sptang.uno): Interactive Chinese ink-brush wuxia web comic faithful to Gu Long's classic novel *Duoqing Jianke Wuqing Jian* (*多情剑客无情剑*), crafted with AI visual consistency workflows. Features desktop and mobile scroll/page-flip reading modes and PWA home-screen support.
+- [Hollywood Cut](https://hollycut.sptang.uno): Lightweight online showcase for generating candid Hollywood behind-the-scenes movie set photos. Supports bring-your-own-API-key (BYOK) usage without cloud photo storage. Companion open-source Agent Skill: https://github.com/sptang2027/spt-hollycut
+- [MixStar](https://mixstar-online.vercel.app): Interactive AI cinema studio where users upload one photo to step directly into real scenes from classic films — complete with period costumes, cinematography, and film grain so it feels like actually acting on set. Includes live film and cast search, cloud `My Cinema` gallery, and bring-your-own-API-key (BYOK) online generation. Companion open-source Agent Skill: https://github.com/sptang2027/spt-mixstar
+
+## Other Utility
+
+- [wechat-multi](https://github.com/sptang2027/wechat-multi): macOS WeChat 4.x multi-instance helper script using app cloning, Bundle ID isolation, and local re-signing while leaving the official app untouched.
