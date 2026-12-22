@@ -13,7 +13,7 @@
 📫 **How to reach me**
 
 - Email: [tangs.version@gmail.com](mailto:tangs.version@gmail.com)
-- Xiaohongshu: [超级TANG- (`TANGD027`)](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9)
+- Xiaohongshu: [超级TANG-](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9)
 - WeChat: `TANGD027`
 
 ---
@@ -60,7 +60,7 @@ Actively maintained multi-agent systems, desktop enhancement suites, and reusabl
 | **X (Twitter)** | [@sptang2027](https://x.com/sptang2027) | AI workflows, builds & daily notes |
 | **YouTube** | [@sptang2027](https://www.youtube.com/@sptang2027) | Tutorials, demos & visual craft |
 | **Bilibili** | [超级TANG-](https://b23.tv/aFT0HOs) | In-depth Chinese AI video tutorials |
-| **Xiaohongshu** | [超级TANG- (`TANGD027`)](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9) | Visual guides, tools & workflows |
+| **Xiaohongshu** | [超级TANG-](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9) | Visual guides, tools & workflows |
 | **Douyin** | [超级TANG](https://v.douyin.com/ukcJgP1Eenc/) | Short-form AI showcases |
 
 <details>
@@ -78,7 +78,7 @@ Actively maintained multi-agent systems, desktop enhancement suites, and reusabl
       </td>
       <td align="center" width="25%">
         <img src="./assets/qr/xiaohongshu-qr.jpg" width="160" alt="Xiaohongshu QR Code for 超级TANG-"><br>
-        <sub><strong>Xiaohongshu</strong><br>TANGD027</sub>
+        <sub><strong>Xiaohongshu</strong><br>超级TANG-</sub>
       </td>
       <td align="center" width="25%">
         <img src="./assets/qr/bilibili-qr.jpg" width="160" alt="Bilibili QR Code for 超级TANG-"><br>

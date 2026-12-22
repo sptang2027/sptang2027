@@ -13,7 +13,7 @@
 📫 **联系我**
 
 - 邮箱：[tangs.version@gmail.com](mailto:tangs.version@gmail.com)
-- 小红书：[超级TANG-（`TANGD027`）](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9)
+- 小红书：[超级TANG-](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9)
 - 个人微信：`TANGD027`
 
 ---
@@ -60,7 +60,7 @@
 | **X (Twitter)** | [@sptang2027](https://x.com/sptang2027) | AI 真实场景落地、开源项目与日常笔记 |
 | **YouTube** | [@sptang2027](https://www.youtube.com/@sptang2027) | AI 工作流教程、工具演示与视觉创作 |
 | **哔哩哔哩** | [超级TANG-](https://b23.tv/aFT0HOs) | 小白友好 AI 深度实战视频 |
-| **小红书** | [超级TANG-（`TANGD027`）](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9) | 视觉指南、提效工具与工作流拆解 |
+| **小红书** | [超级TANG-](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9) | 视觉指南、提效工具与工作流拆解 |
 | **抖音** | [超级TANG](https://v.douyin.com/ukcJgP1Eenc/) | AI 短视频实战演示 |
 
 <details>
@@ -78,7 +78,7 @@
       </td>
       <td align="center" width="25%">
         <img src="./assets/qr/xiaohongshu-qr.jpg" width="160" alt="小红书 超级TANG- 二维码"><br>
-        <sub><strong>小红书</strong><br>TANGD027</sub>
+        <sub><strong>小红书</strong><br>超级TANG-</sub>
       </td>
       <td align="center" width="25%">
         <img src="./assets/qr/bilibili-qr.jpg" width="160" alt="B站 超级TANG- 二维码"><br>
