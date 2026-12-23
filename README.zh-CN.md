@@ -16,6 +16,7 @@
 - 个人微信：`TANGD027`
 - 小红书：[超级TANG-](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9)
 - 抖音：[超级TANG](https://v.douyin.com/ukcJgP1Eenc/)
+- B站：[超级TANG-](https://b23.tv/aFT0HOs)
 
 ---
 
@@ -31,22 +32,22 @@
 - 🌐 [**agy-region-unblock**](https://github.com/sptang2027/agy-region-unblock) — macOS + Clash Verge Rev 免 TUN 代理分流与地区解锁套件（`403`/`400`），内置并发体检与 WARP 干净出口。
 - <img src="./assets/readme/icons/agy-plus.svg" width="18" height="18" align="absmiddle" alt="agy-plus"> [**agy-plus**](https://github.com/sptang2027/agy-plus) — Antigravity 2.0 零改包增强中枢：中英秒切、双环额度与上下文监测、长文零遮挡划词与语音批注。
 
-<table width="100%">
-  <tr>
-    <td width="100%">
-      <img src="./assets/readme/icons/agent-finder.svg" width="24" height="24" align="absmiddle" alt="agent-finder">&nbsp;
-      <a href="https://github.com/sptang2027/agent-finder"><strong>agent-finder</strong></a> — <strong>时间轴导航与全文秒搜插件</strong><br>
-      鱼眼时间轴一键直达 · 标星收藏重点 · 压缩前历史完整找回 · 同项目跨对话毫秒检索 · 零依赖纯本地只读
-    </td>
-  </tr>
-  <tr>
-    <td width="100%">
-      <img src="./assets/readme/icons/seen-it.svg" width="24" height="24" align="absmiddle" alt="seen-it">&nbsp;
-      <a href="https://github.com/sptang2027/seen-it"><strong>seen-it</strong></a> — <strong>本地记忆系统插件（MCP）</strong><br>
-      视频、链接、文档、参考图看过就记住 · 自动防重读 · 长视频只补缺口 · 跨项目直接复用 · 实打实省 Token
-    </td>
-  </tr>
-</table>
+  <table width="100%">
+    <tr>
+      <td width="100%">
+        <img src="./assets/readme/icons/agent-finder.svg" width="18" height="18" align="absmiddle" alt="agent-finder">&nbsp;
+        <a href="https://github.com/sptang2027/agent-finder"><strong>agent-finder</strong></a> — <strong>时间轴导航与全文秒搜插件</strong><br>
+        鱼眼时间轴一键直达 · 标星收藏重点 · 压缩前历史完整找回 · 同项目跨对话毫秒检索 · 零依赖纯本地只读
+      </td>
+    </tr>
+    <tr>
+      <td width="100%">
+        <img src="./assets/readme/icons/seen-it.svg" width="18" height="18" align="absmiddle" alt="seen-it">&nbsp;
+        <a href="https://github.com/sptang2027/seen-it"><strong>seen-it</strong></a> — <strong>本地记忆系统插件</strong><br>
+        视频、链接、文档、参考图看过就记住 · 自动防重读 · 长视频只补缺口 · 跨项目直接复用 · 实打实省 Token · 可独立使用，内置 MCP 服务
+      </td>
+    </tr>
+  </table>
 
 ### Agent Skills
 
