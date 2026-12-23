@@ -13,8 +13,9 @@
 📫 **How to reach me**
 
 - Email: [tangs.version@gmail.com](mailto:tangs.version@gmail.com)
-- Xiaohongshu: [超级TANG-](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9)
 - WeChat: `TANGD027`
+- Xiaohongshu: [超级TANG-](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9)
+- Douyin: [超级TANG](https://v.douyin.com/ukcJgP1Eenc/)
 
 ---
 
@@ -26,23 +27,34 @@ Multi-agent systems and modular productivity tools — each works standalone or 
   <img src="./assets/readme/toolchain-map.svg" width="100%" alt="Modular AI Agent Toolchain: Antigravity (agy-region-unblock, agy-plus) & AI Agent Workflow Suite (agy-plus, agent-finder, seen-it)">
 </p>
 
-| Product | Category | What it does | Stars |
-| --- | :---: | --- | :---: |
-| [**spt-lifeos**](https://github.com/sptang2027/spt-lifeos) | Second Brain | **Self-evolving multi-agent AI second brain & PKM operating system** — 5-layer architecture, 10 cooperating agents, pure Markdown ready out of the box. | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-lifeos?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-lifeos/stargazers) |
-| [**agy-region-unblock**](https://github.com/sptang2027/agy-region-unblock) | Antigravity | **No-TUN proxy routing & region-unlock kit (`403`/`400`)** on macOS + Clash Verge Rev — concurrent node checks (`agy-check`), clean-IP Cloudflare WARP fallback, and 60%–80% traffic savings. | [![Stars](https://img.shields.io/github/stars/sptang2027/agy-region-unblock?style=flat&color=2474CC&label=Stars)](https://github.com/sptang2027/agy-region-unblock/stargazers) |
-| [**agy-plus**](https://github.com/sptang2027/agy-plus) | Antigravity · Hub | **Daily UI & status hub (zero-patch, zero-dependency)** — live EN/ZH switcher (3,000+ terms), dual-ring quota / context monitor with smart `/compact` alerts, and non-blocking inline + voice annotations. | [![Stars](https://img.shields.io/github/stars/sptang2027/agy-plus?style=flat&color=2474CC&label=Stars)](https://github.com/sptang2027/agy-plus/stargazers) |
-| [**agent-finder**](https://github.com/sptang2027/agent-finder) | Workflow Suite | **For Humans · Recall exact quotes** — timeline navigation and cross-conversation full-text search across the same project. | [![Stars](https://img.shields.io/github/stars/sptang2027/agent-finder?style=flat&color=DD4F22&label=Stars)](https://github.com/sptang2027/agent-finder/stargazers) |
-| [**seen-it**](https://github.com/sptang2027/seen-it) | Workflow Suite | **For AI · Save external context tokens** — local memory for watched videos, articles, and repos; skips re-fetching duplicate links, fills video timestamp gaps only, and shares public memory across projects. | [![Stars](https://img.shields.io/github/stars/sptang2027/seen-it?style=flat&color=DD4F22&label=Stars)](https://github.com/sptang2027/seen-it/stargazers) |
+- 🧠 [**spt-lifeos**](https://github.com/sptang2027/spt-lifeos) — Self-evolving multi-agent AI second brain & PKM OS (5 layers, 10 agents, pure Markdown out of the box).
+- 🌐 [**agy-region-unblock**](https://github.com/sptang2027/agy-region-unblock) — No-TUN proxy routing & region-unlock kit (`403`/`400`) for macOS + Clash Verge Rev, with `agy-check` and WARP fallback.
+- <img src="./assets/readme/icons/agy-plus.svg" width="18" height="18" align="absmiddle" alt="agy-plus"> [**agy-plus**](https://github.com/sptang2027/agy-plus) — Zero-patch UI & status hub for Antigravity 2.0: live EN/ZH toggle, dual-ring quota/context monitor, and inline + voice annotations.
+
+<table width="100%">
+  <tr>
+    <td width="100%">
+      <img src="./assets/readme/icons/agent-finder.svg" width="24" height="24" align="absmiddle" alt="agent-finder">&nbsp;
+      <a href="https://github.com/sptang2027/agent-finder"><strong>agent-finder</strong></a> — <strong>Timeline Navigation &amp; Full-Text Search Plugin</strong><br>
+      Edge fisheye jump bar · Star bookmarks · Pre-compact history recovery · Cross-conversation search · Zero dependencies, local read-only
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      <img src="./assets/readme/icons/seen-it.svg" width="24" height="24" align="absmiddle" alt="seen-it">&nbsp;
+      <a href="https://github.com/sptang2027/seen-it"><strong>seen-it</strong></a> — <strong>Local Memory Plugin (MCP)</strong><br>
+      Remembers watched videos, links, docs &amp; reference images · Auto-skips duplicate re-reads · Fills video gaps only · Cross-project reuse · Slashes token spend
+    </td>
+  </tr>
+</table>
 
 ### Agent Skills
 
 Reusable, model-agnostic Agent Skills compatible with Antigravity, Claude Code, Codex, and Cursor:
 
-| Skill | Highlights | Stars |
-| --- | --- | :---: |
-| [**wuxia-skill**](https://github.com/sptang2027/wuxia-skill) | Chinese ink-brush martial arts comic creation Skill for classic wuxia scenes and storyboards. | [![Stars](https://img.shields.io/github/stars/sptang2027/wuxia-skill?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/wuxia-skill/stargazers) |
-| [**spt-hollycut**](https://github.com/sptang2027/spt-hollycut) | Behind-the-scenes Hollywood movie set photo Skill — locks face & wardrobe with realistic camera/rig crew details and Kodak 500T film grain. | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-hollycut?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-hollycut/stargazers) |
-| [**spt-mixstar**](https://github.com/sptang2027/spt-mixstar) | Upload one photo and step right into iconic movie scenes as if you were actually cast in the film — matches era-accurate costumes, lighting, and film grain alongside leads or cult supporting characters, with fact verification, Retake, Refine, and 9:16 3-view costume sheets. | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-mixstar?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-mixstar/stargazers) |
+- 🖌️ [**wuxia-skill**](https://github.com/sptang2027/wuxia-skill) — Chinese ink-brush martial arts comic creation Skill for classic wuxia scenes and storyboards.
+- 🎬 [**spt-hollycut**](https://github.com/sptang2027/spt-hollycut) — Behind-the-scenes Hollywood set photo Skill that locks face and wardrobe with realistic crew details and film grain.
+- 🎞️ [**spt-mixstar**](https://github.com/sptang2027/spt-mixstar) — Upload one photo to step into classic movie scenes with era-accurate costumes, lighting, and 9:16 3-view costume sheets.
 
 ### Live Works
 
@@ -93,19 +105,7 @@ Reusable, model-agnostic Agent Skills compatible with Antigravity, Claude Code, 
 
 ### macOS Utility
 
-| Project | Overview | Stars |
-| --- | --- | :---: |
-| [**wechat-multi**](https://github.com/sptang2027/wechat-multi) | Clean macOS WeChat 4.x multi-instance script via app cloning, Bundle ID isolation, and local re-signing without touching the official app. | [![Stars](https://img.shields.io/github/stars/sptang2027/wechat-multi?style=flat&color=4E6B84&label=Stars)](https://github.com/sptang2027/wechat-multi/stargazers) |
-
-### All Channels
-
-| Platform | Handle / Entry | Focus |
-| --- | --- | --- |
-| **X (Twitter)** | [@sptang2027](https://x.com/sptang2027) | AI workflows, builds & daily notes |
-| **YouTube** | [@sptang2027](https://www.youtube.com/@sptang2027) | Tutorials, demos & visual craft |
-| **Bilibili** | [超级TANG-](https://b23.tv/aFT0HOs) | In-depth Chinese AI video tutorials |
-| **Xiaohongshu** | [超级TANG-](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9) | Visual guides, tools & workflows |
-| **Douyin** | [超级TANG](https://v.douyin.com/ukcJgP1Eenc/) | Short-form AI showcases |
+- 💬 [**wechat-multi**](https://github.com/sptang2027/wechat-multi) — Clean macOS WeChat 4.x multi-instance script via app cloning, Bundle ID isolation, and local re-signing without touching the official app.
 
 <details>
   <summary><strong>Scan QR Codes</strong> — WeChat Official Account · Video Account · Xiaohongshu · Bilibili</summary>

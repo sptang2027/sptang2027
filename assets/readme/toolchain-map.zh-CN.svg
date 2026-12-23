@@ -44,17 +44,17 @@
 
   <!-- Node 3 -->
   <rect x="500" y="56" width="198" height="90" rx="10" fill="#FFFFFF" stroke="#F0C2B2" stroke-width="1.5"/>
-  <text x="514" y="76" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">03 · 给「人」回溯原话</text>
+  <text x="514" y="76" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">03 · 时间轴与跨对话检索</text>
   <text x="514" y="99" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800">agent-finder</text>
-  <text x="514" y="119" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5">时间线导航 · 同项目跨对话</text>
-  <text x="514" y="135" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5">全文检索与精准原话定位</text>
+  <text x="514" y="119" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5">鱼眼时间轴 · 压缩前历史找回</text>
+  <text x="514" y="135" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5">同项目跨对话全文秒搜</text>
 
   <line x1="701" y1="101" x2="727" y2="101" stroke="#DD4F22" stroke-width="2" marker-end="url(#arrowOrangeZh)"/>
 
   <!-- Node 4 -->
   <rect x="734" y="56" width="196" height="90" rx="10" fill="#FFFFFF" stroke="#F0C2B2" stroke-width="1.5"/>
-  <text x="748" y="76" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">04 · 给「AI」省资料额度</text>
+  <text x="748" y="76" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">04 · 本地记忆系统插件</text>
   <text x="748" y="99" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800">seen-it</text>
-  <text x="748" y="119" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5">已看视频/文章本地记忆复用</text>
-  <text x="748" y="135" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5">防重读省 Token · 缺口续看</text>
+  <text x="748" y="119" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5">视频/链接/参考图记住不用重看</text>
+  <text x="748" y="135" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5">防重读 · 缺口续看 · 省 Token</text>
 </svg>

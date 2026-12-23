@@ -47,18 +47,18 @@
 
   <!-- Node 3: agent-finder -->
   <rect x="500" y="56" width="198" height="90" rx="10" fill="#FFFFFF" stroke="#F0C2B2" stroke-width="1.5"/>
-  <text x="514" y="76" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">03 · HUMAN RECALL</text>
+  <text x="514" y="76" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">03 · TIMELINE &amp; SEARCH</text>
   <text x="514" y="99" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="800">agent-finder</text>
-  <text x="514" y="119" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Timeline navigation &amp;</text>
-  <text x="514" y="134" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">cross-chat full-text search</text>
+  <text x="514" y="119" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Fisheye timeline, bookmarks</text>
+  <text x="514" y="134" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">&amp; cross-chat full-text search</text>
 
   <!-- Arrow 3 -> 4 -->
   <line x1="701" y1="101" x2="727" y2="101" stroke="#DD4F22" stroke-width="2" marker-end="url(#arrowOrange)"/>
 
   <!-- Node 4: seen-it -->
   <rect x="734" y="56" width="196" height="90" rx="10" fill="#FFFFFF" stroke="#F0C2B2" stroke-width="1.5"/>
-  <text x="748" y="76" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">04 · AI MEMORY</text>
+  <text x="748" y="76" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">04 · LOCAL MEMORY PLUGIN</text>
   <text x="748" y="99" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="800">seen-it</text>
-  <text x="748" y="119" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Save tokens via local media</text>
-  <text x="748" y="134" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">&amp; doc memory reuse</text>
+  <text x="748" y="119" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Skip re-reading links &amp; videos</text>
+  <text x="748" y="134" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Fill gaps · Save tokens</text>
 </svg>

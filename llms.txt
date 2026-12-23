@@ -19,8 +19,8 @@
 
 - [spt-lifeos](https://github.com/sptang2027/spt-lifeos): Self-evolving multi-agent AI second brain and personal knowledge management (PKM) operating system with a 5-layer architecture, 10 cooperating agents, and pure Markdown setup for Claude Code, Antigravity, Codex, Cursor, and Obsidian.
 - [agy-plus](https://github.com/sptang2027/agy-plus): Zero-patch, zero-dependency macOS UI and status hub for Google Antigravity 2.0 — live EN/ZH switcher (3,000+ terms), dual-ring quota and context monitor with `/compact` reminders, and non-blocking inline plus voice annotations.
-- [agent-finder](https://github.com/sptang2027/agent-finder): Zero-dependency, local read-only timeline navigation and full-text search for AI coding agents, starting with Antigravity Desktop. Helps humans recall exact quotes across conversations in the same project.
-- [seen-it](https://github.com/sptang2027/seen-it): Local-first MCP memory server for AI agents that remembers watched videos, articles, and repositories, prevents redundant re-fetching to save tokens, tracks video timestamp gaps, and supports read-only cross-project sharing for public links.
+- [agent-finder](https://github.com/sptang2027/agent-finder): Zero-dependency, local read-only timeline navigation and full-text search for AI coding agents, starting with Antigravity Desktop. Features edge fisheye timeline navigation, star bookmarks, pre-compact history recovery, and cross-conversation full-text search.
+- [seen-it](https://github.com/sptang2027/seen-it): Local-first memory plugin & MCP server for AI agents that remembers watched videos, links, docs, and reference images, skips re-reading duplicate links to save tokens, fills video timestamp gaps only, and supports read-only cross-project sharing for public links.
 - [agy-region-unblock](https://github.com/sptang2027/agy-region-unblock): No-TUN proxy routing and region-unlock toolkit (`403` / `400`) for Google Antigravity 2.0 and `agy` CLI on macOS + Clash Verge Rev, with concurrent node checks (`agy-check`) and Cloudflare WARP fallback.
 
 ## Open-Source Agent Skills

@@ -13,8 +13,9 @@
 📫 **联系我**
 
 - 邮箱：[tangs.version@gmail.com](mailto:tangs.version@gmail.com)
-- 小红书：[超级TANG-](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9)
 - 个人微信：`TANGD027`
+- 小红书：[超级TANG-](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9)
+- 抖音：[超级TANG](https://v.douyin.com/ukcJgP1Eenc/)
 
 ---
 
@@ -26,23 +27,34 @@
   <img src="./assets/readme/toolchain-map.zh-CN.svg" width="100%" alt="模块化 AI Agent 工具链：Antigravity 专项（agy-region-unblock、agy-plus）与 AI Agent 效率套件（agy-plus、agent-finder、seen-it）">
 </p>
 
-| 产品 | 定位 | 核心功能 | Stars |
-| --- | :---: | --- | :---: |
-| [**spt-lifeos**](https://github.com/sptang2027/spt-lifeos) | 第二大脑 | **会自我进化的 AI 第二大脑操作系统**——五层架构、10 个协同 Agent、纯 Markdown 下载即用。 | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-lifeos?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-lifeos/stargazers) |
-| [**agy-region-unblock**](https://github.com/sptang2027/agy-region-unblock) | Antigravity | **免 TUN 代理分流与地区解锁套件（`403`/`400`）**——macOS + Clash Verge Rev，支持交给 AI 自动配置，内置 `agy-check` 并发体检与免费 WARP 干净出口兜底（省 60%–80% 流量）。 | [![Stars](https://img.shields.io/github/stars/sptang2027/agy-region-unblock?style=flat&color=2474CC&label=Stars)](https://github.com/sptang2027/agy-region-unblock/stargazers) |
-| [**agy-plus**](https://github.com/sptang2027/agy-plus) | Antigravity · 中枢 | **日常界面与状态中枢（零改包零依赖）**——中英实时秒切（3,000+ 词库）、额度与上下文双环监测及 `/compact` 智能提醒、AI 长文零遮挡划词与语音批注。 | [![Stars](https://img.shields.io/github/stars/sptang2027/agy-plus?style=flat&color=2474CC&label=Stars)](https://github.com/sptang2027/agy-plus/stargazers) |
-| [**agent-finder**](https://github.com/sptang2027/agent-finder) | 效率套件 | **给「人」回溯原话**——时间线导航与同项目跨对话全文检索，毫秒定位历史讨论原话。 | [![Stars](https://img.shields.io/github/stars/sptang2027/agent-finder?style=flat&color=DD4F22&label=Stars)](https://github.com/sptang2027/agent-finder/stargazers) |
-| [**seen-it**](https://github.com/sptang2027/seen-it) | 效率套件 | **给「AI」省外部资料额度**——本地记住看过的视频、文章与仓库，自动防重读省 Token、视频缺口精准续看，支持跨项目共享公开记忆。 | [![Stars](https://img.shields.io/github/stars/sptang2027/seen-it?style=flat&color=DD4F22&label=Stars)](https://github.com/sptang2027/seen-it/stargazers) |
+- 🧠 [**spt-lifeos**](https://github.com/sptang2027/spt-lifeos) — 会自我进化的 AI 第二大脑操作系统，五层架构、10 个协同 Agent，纯 Markdown 下载即用。
+- 🌐 [**agy-region-unblock**](https://github.com/sptang2027/agy-region-unblock) — macOS + Clash Verge Rev 免 TUN 代理分流与地区解锁套件（`403`/`400`），内置并发体检与 WARP 干净出口。
+- <img src="./assets/readme/icons/agy-plus.svg" width="18" height="18" align="absmiddle" alt="agy-plus"> [**agy-plus**](https://github.com/sptang2027/agy-plus) — Antigravity 2.0 零改包增强中枢：中英秒切、双环额度与上下文监测、长文零遮挡划词与语音批注。
+
+<table width="100%">
+  <tr>
+    <td width="100%">
+      <img src="./assets/readme/icons/agent-finder.svg" width="24" height="24" align="absmiddle" alt="agent-finder">&nbsp;
+      <a href="https://github.com/sptang2027/agent-finder"><strong>agent-finder</strong></a> — <strong>时间轴导航与全文秒搜插件</strong><br>
+      鱼眼时间轴一键直达 · 标星收藏重点 · 压缩前历史完整找回 · 同项目跨对话毫秒检索 · 零依赖纯本地只读
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      <img src="./assets/readme/icons/seen-it.svg" width="24" height="24" align="absmiddle" alt="seen-it">&nbsp;
+      <a href="https://github.com/sptang2027/seen-it"><strong>seen-it</strong></a> — <strong>本地记忆系统插件（MCP）</strong><br>
+      视频、链接、文档、参考图看过就记住 · 自动防重读 · 长视频只补缺口 · 跨项目直接复用 · 实打实省 Token
+    </td>
+  </tr>
+</table>
 
 ### Agent Skills
 
 可跨 Antigravity、Claude Code、Codex、Cursor 直接复用的开源技能：
 
-| Skill | 核心功能 | Stars |
-| --- | --- | :---: |
-| [**wuxia-skill**](https://github.com/sptang2027/wuxia-skill) | 国风水墨武侠漫画创作 Skill，一句话生成经典武侠场景与连环画分镜。 | [![Stars](https://img.shields.io/github/stars/sptang2027/wuxia-skill?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/wuxia-skill/stargazers) |
-| [**spt-hollycut**](https://github.com/sptang2027/spt-hollycut) | 好莱坞电影片场幕后探班合影 Skill——强锁原脸原衣，自动融合片场摇臂/灯光与胶片质感。 | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-hollycut?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-hollycut/stargazers) |
-| [**spt-mixstar**](https://github.com/sptang2027/spt-mixstar) | 上传一张照片，真正“参演”经典电影——自然融入真实剧情名场面、匹配年代戏服与胶片光影，和主角或冷门配角同场对戏；内置剧情核验、单镜重拍、导演精修与 9:16 三视角定妆设定图。 | [![Stars](https://img.shields.io/github/stars/sptang2027/spt-mixstar?style=flat&color=1A4971&label=Stars)](https://github.com/sptang2027/spt-mixstar/stargazers) |
+- 🖌️ [**wuxia-skill**](https://github.com/sptang2027/wuxia-skill) — 国风水墨武侠漫画创作 Skill，一句话生成经典武侠场景与连环画分镜。
+- 🎬 [**spt-hollycut**](https://github.com/sptang2027/spt-hollycut) — 好莱坞片场幕后探班合影 Skill，锁住原脸原衣并融入真实片场布光与胶片质感。
+- 🎞️ [**spt-mixstar**](https://github.com/sptang2027/spt-mixstar) — 上传一张照片“参演”经典电影，自动匹配年代戏服、光影与胶片质感，支持三视角定妆设定图。
 
 ### Live Works
 
@@ -93,19 +105,7 @@
 
 ### macOS Utility
 
-| 项目 | 核心功能 | Stars |
-| --- | --- | :---: |
-| [**wechat-multi**](https://github.com/sptang2027/wechat-multi) | macOS 微信 4.x 无损多开脚本——复制母本、隔离 Bundle ID 并本地重签，官方微信零改动。 | [![Stars](https://img.shields.io/github/stars/sptang2027/wechat-multi?style=flat&color=4E6B84&label=Stars)](https://github.com/sptang2027/wechat-multi/stargazers) |
-
-### 全部社交平台
-
-| 平台 | 主页入口 | 内容方向 |
-| --- | --- | --- |
-| **X (Twitter)** | [@sptang2027](https://x.com/sptang2027) | AI 真实场景落地、开源项目与日常笔记 |
-| **YouTube** | [@sptang2027](https://www.youtube.com/@sptang2027) | AI 工作流教程、工具演示与视觉创作 |
-| **哔哩哔哩** | [超级TANG-](https://b23.tv/aFT0HOs) | 小白友好 AI 深度实战视频 |
-| **小红书** | [超级TANG-](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9) | 视觉指南、提效工具与工作流拆解 |
-| **抖音** | [超级TANG](https://v.douyin.com/ukcJgP1Eenc/) | AI 短视频实战演示 |
+- 💬 [**wechat-multi**](https://github.com/sptang2027/wechat-multi) — macOS 微信 4.x 无损多开脚本，复制母本、隔离 Bundle ID 并本地重签，官方微信零改动。
 
 <details>
   <summary><strong>点击展开扫码关注</strong> — 微信公众号 · 微信视频号 · 小红书 · B站</summary>
