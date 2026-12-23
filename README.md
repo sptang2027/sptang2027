@@ -12,11 +12,34 @@
 
 📫 **How to reach me**
 
-- Email: [tangs.version@gmail.com](mailto:tangs.version@gmail.com)
 - WeChat: `TANGD027`
-- Xiaohongshu: [超级TANG-](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9)
-- Douyin: [超级TANG](https://v.douyin.com/ukcJgP1Eenc/)
-- Bilibili: [超级TANG-](https://b23.tv/aFT0HOs)
+- [Xiaohongshu](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9) · [Douyin](https://v.douyin.com/ukcJgP1Eenc/) · [Bilibili](https://b23.tv/aFT0HOs)
+- Email: [tangs.version@gmail.com](mailto:tangs.version@gmail.com)
+
+<details>
+  <summary><strong>Scan QR Codes</strong> — WeChat Official Account · Video Account · Xiaohongshu · Bilibili</summary>
+  <br>
+  <table>
+    <tr>
+      <td align="center" width="25%">
+        <img src="./assets/qr/wechat-official-qr.png" width="160" alt="WeChat Official Account QR Code for 超级TANG"><br>
+        <sub><strong>WeChat Official</strong><br>超级TANG</sub>
+      </td>
+      <td align="center" width="25%">
+        <img src="./assets/qr/wechat-channels-qr.jpg" width="160" alt="WeChat Video Account QR Code for 超级TANG"><br>
+        <sub><strong>Video Account</strong><br>超级TANG</sub>
+      </td>
+      <td align="center" width="25%">
+        <img src="./assets/qr/xiaohongshu-qr.jpg" width="160" alt="Xiaohongshu QR Code for 超级TANG-"><br>
+        <sub><strong>Xiaohongshu</strong><br>超级TANG-</sub>
+      </td>
+      <td align="center" width="25%">
+        <img src="./assets/qr/bilibili-qr.jpg" width="160" alt="Bilibili QR Code for 超级TANG-"><br>
+        <sub><strong>Bilibili</strong><br>超级TANG-</sub>
+      </td>
+    </tr>
+  </table>
+</details>
 
 ---
 
@@ -107,31 +130,6 @@ Reusable, model-agnostic Agent Skills compatible with Antigravity, Claude Code, 
 ### macOS Utility
 
 - 💬 [**wechat-multi**](https://github.com/sptang2027/wechat-multi) — Clean macOS WeChat 4.x multi-instance script via app cloning, Bundle ID isolation, and local re-signing without touching the official app.
-
-<details>
-  <summary><strong>Scan QR Codes</strong> — WeChat Official Account · Video Account · Xiaohongshu · Bilibili</summary>
-  <br>
-  <table>
-    <tr>
-      <td align="center" width="25%">
-        <img src="./assets/qr/wechat-official-qr.png" width="160" alt="WeChat Official Account QR Code for 超级TANG"><br>
-        <sub><strong>WeChat Official</strong><br>超级TANG</sub>
-      </td>
-      <td align="center" width="25%">
-        <img src="./assets/qr/wechat-channels-qr.jpg" width="160" alt="WeChat Video Account QR Code for 超级TANG"><br>
-        <sub><strong>Video Account</strong><br>超级TANG</sub>
-      </td>
-      <td align="center" width="25%">
-        <img src="./assets/qr/xiaohongshu-qr.jpg" width="160" alt="Xiaohongshu QR Code for 超级TANG-"><br>
-        <sub><strong>Xiaohongshu</strong><br>超级TANG-</sub>
-      </td>
-      <td align="center" width="25%">
-        <img src="./assets/qr/bilibili-qr.jpg" width="160" alt="Bilibili QR Code for 超级TANG-"><br>
-        <sub><strong>Bilibili</strong><br>超级TANG-</sub>
-      </td>
-    </tr>
-  </table>
-</details>
 
 ---
 

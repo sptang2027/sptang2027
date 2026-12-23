@@ -12,11 +12,34 @@
 
 📫 **联系我**
 
+- 微信：`TANGD027`
+- [小红书](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9) · [抖音](https://v.douyin.com/ukcJgP1Eenc/) · [B站](https://b23.tv/aFT0HOs)
 - 邮箱：[tangs.version@gmail.com](mailto:tangs.version@gmail.com)
-- 个人微信：`TANGD027`
-- 小红书：[超级TANG-](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9)
-- 抖音：[超级TANG](https://v.douyin.com/ukcJgP1Eenc/)
-- B站：[超级TANG-](https://b23.tv/aFT0HOs)
+
+<details>
+  <summary><strong>点击展开扫码关注</strong> — 微信公众号 · 微信视频号 · 小红书 · B站</summary>
+  <br>
+  <table>
+    <tr>
+      <td align="center" width="25%">
+        <img src="./assets/qr/wechat-official-qr.png" width="160" alt="微信公众号 超级TANG 二维码"><br>
+        <sub><strong>微信公众号</strong><br>超级TANG</sub>
+      </td>
+      <td align="center" width="25%">
+        <img src="./assets/qr/wechat-channels-qr.jpg" width="160" alt="微信视频号 超级TANG 二维码"><br>
+        <sub><strong>微信视频号</strong><br>超级TANG</sub>
+      </td>
+      <td align="center" width="25%">
+        <img src="./assets/qr/xiaohongshu-qr.jpg" width="160" alt="小红书 超级TANG- 二维码"><br>
+        <sub><strong>小红书</strong><br>超级TANG-</sub>
+      </td>
+      <td align="center" width="25%">
+        <img src="./assets/qr/bilibili-qr.jpg" width="160" alt="B站 超级TANG- 二维码"><br>
+        <sub><strong>哔哩哔哩</strong><br>超级TANG-</sub>
+      </td>
+    </tr>
+  </table>
+</details>
 
 ---
 
@@ -107,31 +130,6 @@
 ### macOS Utility
 
 - 💬 [**wechat-multi**](https://github.com/sptang2027/wechat-multi) — macOS 微信 4.x 无损多开脚本，复制母本、隔离 Bundle ID 并本地重签，官方微信零改动。
-
-<details>
-  <summary><strong>点击展开扫码关注</strong> — 微信公众号 · 微信视频号 · 小红书 · B站</summary>
-  <br>
-  <table>
-    <tr>
-      <td align="center" width="25%">
-        <img src="./assets/qr/wechat-official-qr.png" width="160" alt="微信公众号 超级TANG 二维码"><br>
-        <sub><strong>微信公众号</strong><br>超级TANG</sub>
-      </td>
-      <td align="center" width="25%">
-        <img src="./assets/qr/wechat-channels-qr.jpg" width="160" alt="微信视频号 超级TANG 二维码"><br>
-        <sub><strong>微信视频号</strong><br>超级TANG</sub>
-      </td>
-      <td align="center" width="25%">
-        <img src="./assets/qr/xiaohongshu-qr.jpg" width="160" alt="小红书 超级TANG- 二维码"><br>
-        <sub><strong>小红书</strong><br>超级TANG-</sub>
-      </td>
-      <td align="center" width="25%">
-        <img src="./assets/qr/bilibili-qr.jpg" width="160" alt="B站 超级TANG- 二维码"><br>
-        <sub><strong>哔哩哔哩</strong><br>超级TANG-</sub>
-      </td>
-    </tr>
-  </table>
-</details>
 
 ---
 
