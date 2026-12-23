@@ -32,22 +32,22 @@ Multi-agent systems and modular productivity tools — each works standalone or 
 - 🌐 [**agy-region-unblock**](https://github.com/sptang2027/agy-region-unblock) — No-TUN proxy routing & region-unlock kit (`403`/`400`) for macOS + Clash Verge Rev, with `agy-check` and WARP fallback.
 - <img src="./assets/readme/icons/agy-plus.svg" width="18" height="18" align="absmiddle" alt="agy-plus"> [**agy-plus**](https://github.com/sptang2027/agy-plus) — Zero-patch UI & status hub for Antigravity 2.0: live EN/ZH toggle, dual-ring quota/context monitor, and inline + voice annotations.
 
-  <table width="100%">
-    <tr>
-      <td width="100%">
-        <img src="./assets/readme/icons/agent-finder.svg" width="18" height="18" align="absmiddle" alt="agent-finder">&nbsp;
-        <a href="https://github.com/sptang2027/agent-finder"><strong>agent-finder</strong></a> — <strong>Timeline Navigation &amp; Full-Text Search Plugin</strong><br>
-        Edge fisheye jump bar · Star bookmarks · Pre-compact history recovery · Cross-conversation search · Zero dependencies, local read-only
-      </td>
-    </tr>
-    <tr>
-      <td width="100%">
-        <img src="./assets/readme/icons/seen-it.svg" width="18" height="18" align="absmiddle" alt="seen-it">&nbsp;
-        <a href="https://github.com/sptang2027/seen-it"><strong>seen-it</strong></a> — <strong>Local Memory Plugin</strong><br>
-        Remembers watched videos, links, docs &amp; reference images · Auto-skips duplicate re-reads · Fills video gaps only · Cross-project reuse · Slashes token spend · Standalone plugin with built-in MCP server
-      </td>
-    </tr>
-  </table>
+<table width="100%">
+  <tr>
+    <td width="100%">
+      •&nbsp;&nbsp;<img src="./assets/readme/icons/agent-finder.svg" width="18" height="18" align="absmiddle" alt="agent-finder">&nbsp;
+      <a href="https://github.com/sptang2027/agent-finder"><strong>agent-finder</strong></a> — <strong>Timeline Navigation &amp; Full-Text Search Plugin</strong><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;Edge fisheye jump bar · Star bookmarks · Pre-compact history recovery · Cross-conversation search · Zero dependencies, local read-only
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      •&nbsp;&nbsp;<img src="./assets/readme/icons/seen-it.svg" width="18" height="18" align="absmiddle" alt="seen-it">&nbsp;
+      <a href="https://github.com/sptang2027/seen-it"><strong>seen-it</strong></a> — <strong>Local Memory Plugin</strong><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;Remembers watched videos, links, docs &amp; reference images · Auto-skips duplicate re-reads · Fills video gaps only · Cross-project reuse · Slashes token spend · Standalone plugin with built-in MCP server
+    </td>
+  </tr>
+</table>
 
 ### Agent Skills
 
