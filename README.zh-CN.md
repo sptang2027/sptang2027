@@ -13,8 +13,8 @@
 📫 **联系我**
 
 - 微信：`TANGD027`
-- [小红书](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9) · [抖音](https://v.douyin.com/ukcJgP1Eenc/) · [B站](https://b23.tv/aFT0HOs)
 - 邮箱：[tangs.version@gmail.com](mailto:tangs.version@gmail.com)
+- [小红书](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9) · [抖音](https://v.douyin.com/ukcJgP1Eenc/) · [B站](https://b23.tv/aFT0HOs)
 
 <details>
   <summary><strong>点击展开扫码关注</strong> — 微信公众号 · 微信视频号 · 小红书 · B站</summary>

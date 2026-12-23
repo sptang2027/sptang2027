@@ -13,8 +13,8 @@
 📫 **How to reach me**
 
 - WeChat: `TANGD027`
-- [Xiaohongshu](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9) · [Douyin](https://v.douyin.com/ukcJgP1Eenc/) · [Bilibili](https://b23.tv/aFT0HOs)
 - Email: [tangs.version@gmail.com](mailto:tangs.version@gmail.com)
+- [Xiaohongshu](https://www.xiaohongshu.com/user/profile/65f91dc4000000000b0315c9) · [Douyin](https://v.douyin.com/ukcJgP1Eenc/) · [Bilibili](https://b23.tv/aFT0HOs)
 
 <details>
   <summary><strong>Scan QR Codes</strong> — WeChat Official Account · Video Account · Xiaohongshu · Bilibili</summary>
