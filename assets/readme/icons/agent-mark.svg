@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- High-contrast outer bezel matching agent-finder & seen-it icon language -->
+  <rect x="14" y="18" width="100" height="92" rx="22" fill="#232D30" stroke="#F6F2DF" stroke-width="3.5"/>
+  <!-- Retro sage-mint upper instrument panel (completes Orange / Mint / Mustard triad) -->
+  <rect x="20" y="24" width="88" height="52" rx="14" fill="#3B7D6E" stroke="#224D43" stroke-width="2.5"/>
+  <!-- Left main text column with highlighted quote bar -->
+  <rect x="28" y="34" width="28" height="6" rx="3" fill="#F6F2DF" fill-opacity="0.88"/>
+  <rect x="28" y="45" width="32" height="9" rx="4" fill="#F6C85F"/>
+  <rect x="28" y="59" width="24" height="6" rx="3" fill="#F6F2DF" fill-opacity="0.72"/>
+  <!-- Right non-blocking side annotation popover card -->
+  <rect x="66" y="31" width="34" height="38" rx="8" fill="#F6F2DF" stroke="#232D30" stroke-width="2.5"/>
+  <rect x="72" y="38" width="16" height="5" rx="2.5" fill="#DD4F22"/>
+  <rect x="72" y="48" width="22" height="4.5" rx="2.2" fill="#232D30"/>
+  <rect x="72" y="56" width="16" height="4.5" rx="2.2" fill="#5A666B"/>
+  <!-- Bottom staged annotation tray & send pill metaphor -->
+  <rect x="24" y="83" width="80" height="16" rx="8" fill="#171E20" stroke="#3C3A34" stroke-width="2"/>
+  <circle cx="33" cy="91" r="4.2" fill="#6CE8A4"/>
+  <rect x="42" y="88.5" width="26" height="5" rx="2.5" fill="#5A666B"/>
+  <rect x="74" y="87" width="25" height="8" rx="4" fill="#F6C85F"/>
+</svg>

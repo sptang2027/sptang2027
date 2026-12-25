@@ -53,29 +53,35 @@ Multi-agent systems and modular productivity tools — each works standalone or 
 
 - 🧠 [**spt-lifeos**](https://github.com/sptang2027/spt-lifeos) — Self-evolving multi-agent AI second brain & PKM OS (5 layers, 10 agents, pure Markdown out of the box).
 - 🌐 [**agy-region-unblock**](https://github.com/sptang2027/agy-region-unblock) — Region-check fix & No-TUN proxy routing (`403`/`400`) for macOS + Clash Verge Rev, with `agy-check` and WARP fallback.
-- 🈳 [**agy-zh**](https://github.com/sptang2027/agy-zh) — Live EN/ZH localization orb & curated dictionary (3,000+ terms) for Antigravity 2.0; archived once official native Chinese ships.
-- <img src="./assets/readme/icons/agy-plus.svg" width="18" height="18" align="absmiddle" alt="agy-plus"> [**agy-plus**](https://github.com/sptang2027/agy-plus) — Zero-patch quota, context & API spend monitor for Antigravity 2.0: dual-ring HUD, cost budgeting, and smart `/compact` reminders.
+- <img src="./assets/readme/icons/agy-zh.svg" width="16" height="16" align="absmiddle" alt="agy-zh"> [**agy-zh**](https://github.com/sptang2027/agy-zh) — Live EN/ZH localization orb & curated dictionary (3,000+ terms) for Antigravity 2.0; archived once official native Chinese ships.
+- <img src="./assets/readme/icons/agy-plus.svg" width="16" height="16" align="absmiddle" alt="agy-plus"> [**agy-plus**](https://github.com/sptang2027/agy-plus) — Zero-patch quota, context & API spend monitor for Antigravity 2.0: dual-ring HUD, cost budgeting, and smart `/compact` reminders.
 
 <table width="100%">
   <tr>
-    <td width="100%">
-      •&nbsp;&nbsp;<img src="./assets/readme/icons/agent-finder.svg" width="18" height="18" align="absmiddle" alt="agent-finder">&nbsp;
+    <td width="44" align="center" valign="top">
+      <img src="./assets/readme/icons/agent-finder.svg" width="24" height="24" alt="agent-finder">
+    </td>
+    <td valign="top">
       <a href="https://github.com/sptang2027/agent-finder"><strong>agent-finder</strong></a> — <strong>Timeline Navigation &amp; Full-Text Search Plugin</strong><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;Edge fisheye jump bar · Star bookmarks · Pre-compact history recovery · Cross-conversation search · Zero dependencies, local read-only
+      Native support for Antigravity, Codex (<code>ChatGPT.app</code>) &amp; DeepSeek Harness · Edge fisheye timeline · Pre-compact &amp; cross-conversation search · Zero-damping magnetic Find button · 4 themes · Zero dependencies, local read-only
     </td>
   </tr>
   <tr>
-    <td width="100%">
-      •&nbsp;&nbsp;✏️&nbsp;
+    <td width="44" align="center" valign="top">
+      <img src="./assets/readme/icons/agent-mark.svg" width="24" height="24" alt="agent-mark">
+    </td>
+    <td valign="top">
       <a href="https://github.com/sptang2027/agent-mark"><strong>agent-mark</strong></a> — <strong>Non-Blocking Long-Form Annotation Plugin</strong><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;Inline, paragraph &amp; voice annotations for AI responses · Zero occlusion · Links directly with <code>agent-finder</code> · Co-docks on desktop bottom bar
+      Native support for Antigravity, Codex (<code>ChatGPT.app</code>) &amp; DeepSeek Harness · Side non-occluding popover · Native voice dictation · Collapsible sent cards · 4 themes · Links directly with <code>agent-finder</code>
     </td>
   </tr>
   <tr>
-    <td width="100%">
-      •&nbsp;&nbsp;<img src="./assets/readme/icons/seen-it.svg" width="18" height="18" align="absmiddle" alt="seen-it">&nbsp;
+    <td width="44" align="center" valign="top">
+      <img src="./assets/readme/icons/seen-it.svg" width="24" height="24" alt="seen-it">
+    </td>
+    <td valign="top">
       <a href="https://github.com/sptang2027/seen-it"><strong>seen-it</strong></a> — <strong>Local Memory Plugin</strong><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;Remembers watched videos, links, docs &amp; reference images · Auto-skips duplicate re-reads · Fills video gaps only · Cross-project reuse · Slashes token spend · Standalone plugin with built-in MCP server
+      Remembers watched videos, links, docs &amp; reference images · Auto-skips duplicate re-reads · Fills video gaps only · Cross-project reuse · Slashes token spend · Standalone plugin with built-in MCP server
     </td>
   </tr>
 </table>

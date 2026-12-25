@@ -53,29 +53,35 @@
 
 - 🧠 [**spt-lifeos**](https://github.com/sptang2027/spt-lifeos) — 会自我进化的 AI 第二大脑操作系统，五层架构、10 个协同 Agent，纯 Markdown 下载即用。
 - 🌐 [**agy-region-unblock**](https://github.com/sptang2027/agy-region-unblock) — macOS + Clash Verge Rev 地区检测修复与免 TUN 代理分流套件（`403`/`400`），内置并发体检与 WARP 干净出口。
-- 🈳 [**agy-zh**](https://github.com/sptang2027/agy-zh) — Antigravity 2.0 实时中英汉化悬浮球与 3,000+ 精选词库，官方原生中文上线后归档停更。
-- <img src="./assets/readme/icons/agy-plus.svg" width="18" height="18" align="absmiddle" alt="agy-plus"> [**agy-plus**](https://github.com/sptang2027/agy-plus) — Antigravity 2.0 零改包额度与上下文双环监测：内置 API 花费预算与智能 `/compact` 提醒。
+- <img src="./assets/readme/icons/agy-zh.svg" width="16" height="16" align="absmiddle" alt="agy-zh"> [**agy-zh**](https://github.com/sptang2027/agy-zh) — Antigravity 2.0 实时中英汉化悬浮球与 3,000+ 精选词库，官方原生中文上线后归档停更。
+- <img src="./assets/readme/icons/agy-plus.svg" width="16" height="16" align="absmiddle" alt="agy-plus"> [**agy-plus**](https://github.com/sptang2027/agy-plus) — Antigravity 2.0 零改包额度与上下文双环监测：内置 API 花费预算与智能 `/compact` 提醒。
 
 <table width="100%">
   <tr>
-    <td width="100%">
-      •&nbsp;&nbsp;<img src="./assets/readme/icons/agent-finder.svg" width="18" height="18" align="absmiddle" alt="agent-finder">&nbsp;
+    <td width="44" align="center" valign="top">
+      <img src="./assets/readme/icons/agent-finder.svg" width="24" height="24" alt="agent-finder">
+    </td>
+    <td valign="top">
       <a href="https://github.com/sptang2027/agent-finder"><strong>agent-finder</strong></a> — <strong>时间轴导航与全文秒搜插件</strong><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;鱼眼时间轴一键直达 · 标星收藏重点 · 压缩前历史完整找回 · 同项目跨对话毫秒检索 · 零依赖纯本地只读
+      原生支持 Antigravity、Codex（<code>ChatGPT.app</code>）与 DeepSeek Harness · 鱼眼时间轴 · 压缩前与跨对话只读秒搜 · 零阻尼磁吸检索键 · 4 套外观 · 零依赖纯本地
     </td>
   </tr>
   <tr>
-    <td width="100%">
-      •&nbsp;&nbsp;✏️&nbsp;
+    <td width="44" align="center" valign="top">
+      <img src="./assets/readme/icons/agent-mark.svg" width="24" height="24" alt="agent-mark">
+    </td>
+    <td valign="top">
       <a href="https://github.com/sptang2027/agent-mark"><strong>agent-mark</strong></a> — <strong>跨桌面端 AI 长文零遮挡批注插件</strong><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;划词、逐段与语音批注 · 零遮挡保留阅读节奏 · 直连 <code>agent-finder</code> 检索跳转 · 与底栏微件共驻联动
+      原生支持 Antigravity、Codex（<code>ChatGPT.app</code>）与 DeepSeek Harness · 侧边零遮挡让位 · 原生听写语音联动 · 已发批注折叠卡片 · 4 套外观 · 直连 <code>agent-finder</code>
     </td>
   </tr>
   <tr>
-    <td width="100%">
-      •&nbsp;&nbsp;<img src="./assets/readme/icons/seen-it.svg" width="18" height="18" align="absmiddle" alt="seen-it">&nbsp;
+    <td width="44" align="center" valign="top">
+      <img src="./assets/readme/icons/seen-it.svg" width="24" height="24" alt="seen-it">
+    </td>
+    <td valign="top">
       <a href="https://github.com/sptang2027/seen-it"><strong>seen-it</strong></a> — <strong>本地记忆系统插件</strong><br>
-      &nbsp;&nbsp;&nbsp;&nbsp;视频、链接、文档、参考图看过就记住 · 自动防重读 · 长视频只补缺口 · 跨项目直接复用 · 实打实省 Token · 可独立使用，内置 MCP 服务
+      视频、链接、文档、参考图看过就记住 · 自动防重读 · 长视频只补缺口 · 跨项目直接复用 · 实打实省 Token · 可独立使用，内置 MCP 服务
     </td>
   </tr>
 </table>

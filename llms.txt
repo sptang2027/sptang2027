@@ -27,8 +27,8 @@
 
 ### Cross-Agent Suite
 
-- [agent-finder](https://github.com/sptang2027/agent-finder): Zero-dependency, local read-only timeline navigation and full-text search for AI coding agents, starting with Antigravity Desktop. Features edge fisheye timeline navigation, star bookmarks, pre-compact history recovery, cross-conversation full-text search, and direct linkage into `agent-mark`.
-- [agent-mark](https://github.com/sptang2027/agent-mark): Cross-desktop non-blocking inline, paragraph, and voice annotation layer for long-form AI responses; co-docks on the desktop bottom bar with `agy-plus` and `agent-finder`.
+- [agent-finder](https://github.com/sptang2027/agent-finder): Zero-dependency, local read-only timeline navigation and full-text search for AI coding agents on macOS, natively supporting Antigravity Desktop, Codex Desktop (`ChatGPT.app`), and DeepSeek Harness Desktop (`DeepSeek Harness.app`) via a single background daemon. Features edge fisheye timeline navigation, star bookmarks, pre-compact history recovery, cross-conversation read-only search, zero-damping magnetic Find button, 4 unified themes (Apollo / Mint / Sky / System), and direct linkage into `agent-mark`.
+- [agent-mark](https://github.com/sptang2027/agent-mark): Cross-desktop non-blocking inline, paragraph, and voice annotation layer for long-form AI responses on macOS, natively supporting Antigravity Desktop, Codex Desktop (`ChatGPT.app`), and DeepSeek Harness Desktop (`DeepSeek Harness.app`) via a single background daemon. Features right-side non-occluding layout shift, native voice dictation mirroring, collapsible sent annotation cards, 4 unified themes (Apollo / Mint / Sky / System), and direct linkage with `agent-finder`.
 - [seen-it](https://github.com/sptang2027/seen-it): Local-first memory plugin & MCP server for AI agents that remembers watched videos, links, docs, and reference images, skips re-reading duplicate links to save tokens, fills video timestamp gaps only, and supports read-only cross-project sharing for public links.
 
 ## Open-Source Agent Skills
