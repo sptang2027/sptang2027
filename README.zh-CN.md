@@ -48,7 +48,7 @@
 多 Agent 系统与模块化效率插件，每个工具均可独立按需使用，也能按使用场景自由组合：
 
 <p align="center">
-  <img src="./assets/readme/toolchain-map.zh-CN.svg" width="100%" alt="模块化 AI Agent 工具链：Antigravity 专属线（agy-region-unblock、agy-zh、agy-plus）与跨 Agent 通用线（agent-finder、agent-mark、seen-it）">
+  <img src="./assets/readme/toolchain-map.zh-CN.svg" width="100%" alt="模块化 AI Agent 工具链：Antigravity 专属（agy-region-unblock、agy-zh、agy-plus）与跨 Agent 通用（agent-finder、agent-mark、seen-it）">
 </p>
 
 - 🧠 [**spt-lifeos**](https://github.com/sptang2027/spt-lifeos) — 会自我进化的 AI 第二大脑操作系统，五层架构、10 个协同 Agent，纯 Markdown 下载即用。
