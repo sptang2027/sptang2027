@@ -48,12 +48,13 @@
 Multi-agent systems and modular productivity tools — each works standalone or together as a seamless workflow:
 
 <p align="center">
-  <img src="./assets/readme/toolchain-map.svg" width="100%" alt="Modular AI Agent Toolchain: Antigravity (agy-region-unblock, agy-plus) & AI Agent Workflow Suite (agy-plus, agent-finder, seen-it)">
+  <img src="./assets/readme/toolchain-map.svg" width="100%" alt="Modular AI Agent Toolchain: Antigravity Dedicated (agy-region-unblock, agy-zh, agy-plus) & Cross-Agent Suite (agent-finder, agent-mark, seen-it)">
 </p>
 
 - 🧠 [**spt-lifeos**](https://github.com/sptang2027/spt-lifeos) — Self-evolving multi-agent AI second brain & PKM OS (5 layers, 10 agents, pure Markdown out of the box).
-- 🌐 [**agy-region-unblock**](https://github.com/sptang2027/agy-region-unblock) — No-TUN proxy routing & region-unlock kit (`403`/`400`) for macOS + Clash Verge Rev, with `agy-check` and WARP fallback.
-- <img src="./assets/readme/icons/agy-plus.svg" width="18" height="18" align="absmiddle" alt="agy-plus"> [**agy-plus**](https://github.com/sptang2027/agy-plus) — Zero-patch UI & status hub for Antigravity 2.0: live EN/ZH toggle, dual-ring quota/context monitor, and inline + voice annotations.
+- 🌐 [**agy-region-unblock**](https://github.com/sptang2027/agy-region-unblock) — Region-check fix & No-TUN proxy routing (`403`/`400`) for macOS + Clash Verge Rev, with `agy-check` and WARP fallback.
+- 🈳 [**agy-zh**](https://github.com/sptang2027/agy-zh) — Live EN/ZH localization orb & curated dictionary (3,000+ terms) for Antigravity 2.0; archived once official native Chinese ships.
+- <img src="./assets/readme/icons/agy-plus.svg" width="18" height="18" align="absmiddle" alt="agy-plus"> [**agy-plus**](https://github.com/sptang2027/agy-plus) — Zero-patch quota, context & API spend monitor for Antigravity 2.0: dual-ring HUD, cost budgeting, and smart `/compact` reminders.
 
 <table width="100%">
   <tr>
@@ -61,6 +62,13 @@ Multi-agent systems and modular productivity tools — each works standalone or 
       •&nbsp;&nbsp;<img src="./assets/readme/icons/agent-finder.svg" width="18" height="18" align="absmiddle" alt="agent-finder">&nbsp;
       <a href="https://github.com/sptang2027/agent-finder"><strong>agent-finder</strong></a> — <strong>Timeline Navigation &amp; Full-Text Search Plugin</strong><br>
       &nbsp;&nbsp;&nbsp;&nbsp;Edge fisheye jump bar · Star bookmarks · Pre-compact history recovery · Cross-conversation search · Zero dependencies, local read-only
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      •&nbsp;&nbsp;✏️&nbsp;
+      <a href="https://github.com/sptang2027/agent-mark"><strong>agent-mark</strong></a> — <strong>Non-Blocking Long-Form Annotation Plugin</strong><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;Inline, paragraph &amp; voice annotations for AI responses · Zero occlusion · Links directly with <code>agent-finder</code> · Co-docks on desktop bottom bar
     </td>
   </tr>
   <tr>

@@ -48,12 +48,13 @@
 多 Agent 系统与模块化效率插件，每个工具均可独立按需使用，也能按使用场景自由组合：
 
 <p align="center">
-  <img src="./assets/readme/toolchain-map.zh-CN.svg" width="100%" alt="模块化 AI Agent 工具链：Antigravity 专项（agy-region-unblock、agy-plus）与 AI Agent 效率套件（agy-plus、agent-finder、seen-it）">
+  <img src="./assets/readme/toolchain-map.zh-CN.svg" width="100%" alt="模块化 AI Agent 工具链：Antigravity 专属线（agy-region-unblock、agy-zh、agy-plus）与跨 Agent 通用线（agent-finder、agent-mark、seen-it）">
 </p>
 
 - 🧠 [**spt-lifeos**](https://github.com/sptang2027/spt-lifeos) — 会自我进化的 AI 第二大脑操作系统，五层架构、10 个协同 Agent，纯 Markdown 下载即用。
-- 🌐 [**agy-region-unblock**](https://github.com/sptang2027/agy-region-unblock) — macOS + Clash Verge Rev 免 TUN 代理分流与地区解锁套件（`403`/`400`），内置并发体检与 WARP 干净出口。
-- <img src="./assets/readme/icons/agy-plus.svg" width="18" height="18" align="absmiddle" alt="agy-plus"> [**agy-plus**](https://github.com/sptang2027/agy-plus) — Antigravity 2.0 零改包增强中枢：中英秒切、双环额度与上下文监测、长文零遮挡划词与语音批注。
+- 🌐 [**agy-region-unblock**](https://github.com/sptang2027/agy-region-unblock) — macOS + Clash Verge Rev 地区检测修复与免 TUN 代理分流套件（`403`/`400`），内置并发体检与 WARP 干净出口。
+- 🈳 [**agy-zh**](https://github.com/sptang2027/agy-zh) — Antigravity 2.0 实时中英汉化悬浮球与 3,000+ 精选词库，官方原生中文上线后归档停更。
+- <img src="./assets/readme/icons/agy-plus.svg" width="18" height="18" align="absmiddle" alt="agy-plus"> [**agy-plus**](https://github.com/sptang2027/agy-plus) — Antigravity 2.0 零改包额度与上下文双环监测：内置 API 花费预算与智能 `/compact` 提醒。
 
 <table width="100%">
   <tr>
@@ -61,6 +62,13 @@
       •&nbsp;&nbsp;<img src="./assets/readme/icons/agent-finder.svg" width="18" height="18" align="absmiddle" alt="agent-finder">&nbsp;
       <a href="https://github.com/sptang2027/agent-finder"><strong>agent-finder</strong></a> — <strong>时间轴导航与全文秒搜插件</strong><br>
       &nbsp;&nbsp;&nbsp;&nbsp;鱼眼时间轴一键直达 · 标星收藏重点 · 压缩前历史完整找回 · 同项目跨对话毫秒检索 · 零依赖纯本地只读
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      •&nbsp;&nbsp;✏️&nbsp;
+      <a href="https://github.com/sptang2027/agent-mark"><strong>agent-mark</strong></a> — <strong>跨桌面端 AI 长文零遮挡批注插件</strong><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;划词、逐段与语音批注 · 零遮挡保留阅读节奏 · 直连 <code>agent-finder</code> 检索跳转 · 与底栏微件共驻联动
     </td>
   </tr>
   <tr>

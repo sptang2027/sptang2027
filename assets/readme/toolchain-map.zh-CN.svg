@@ -1,60 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 176" role="img" aria-label="AI Agent 递进工具链结构图">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 374" role="img" aria-label="双线 AI Agent 工具链关系图：Antigravity 专属线与跨 Agent 通用线">
   <defs>
     <linearGradient id="bgCardZh" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#FAF8F3"/>
       <stop offset="100%" stop-color="#F2EEE5"/>
     </linearGradient>
-    <marker id="arrowBlueZh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-      <path d="M0,1 L9,5 L0,9 Z" fill="#2474CC"/>
-    </marker>
     <marker id="arrowOrangeZh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
       <path d="M0,1 L9,5 L0,9 Z" fill="#DD4F22"/>
     </marker>
   </defs>
 
-  <rect x="1" y="1" width="958" height="174" rx="14" fill="url(#bgCardZh)" stroke="#DCD6C8" stroke-width="1.5"/>
+  <!-- 外层暖米底卡片（兼容 GitHub 浅色与深色模式） -->
+  <rect x="1" y="1" width="958" height="372" rx="14" fill="url(#bgCardZh)" stroke="#DCD6C8" stroke-width="1.5"/>
 
-  <!-- 框 1：Antigravity（框住 01 + 02） -->
-  <rect x="18" y="16" width="448" height="144" rx="12" fill="#2474CC" fill-opacity="0.06" stroke="#2474CC" stroke-width="1.5" stroke-dasharray="6 4"/>
-  <rect x="30" y="24" width="136" height="20" rx="10" fill="#2474CC"/>
-  <text x="98" y="38" text-anchor="middle" fill="#FAF5E8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11" font-weight="700">Antigravity 专项</text>
+  <!-- 上行蓝虚线框：Antigravity 专属线 -->
+  <rect x="18" y="16" width="924" height="140" rx="12" fill="#2474CC" fill-opacity="0.06" stroke="#2474CC" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <rect x="32" y="24" width="150" height="20" rx="10" fill="#2474CC"/>
+  <text x="107" y="38" text-anchor="middle" fill="#FAF5E8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11" font-weight="700">Antigravity 专属线</text>
+  <text x="926" y="38" text-anchor="end" fill="#2474CC" fill-opacity="0.82" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="10.5" font-weight="600">macOS · 零改包专属增强</text>
 
-  <!-- 框 2：AI Agent 效率套件（框住 02 + 03 + 04） -->
-  <rect x="246" y="16" width="696" height="144" rx="12" fill="#DD4F22" fill-opacity="0.05" stroke="#DD4F22" stroke-width="1.75"/>
-  <rect x="688" y="24" width="242" height="20" rx="10" fill="#DD4F22"/>
-  <text x="809" y="38" text-anchor="middle" fill="#FAF5E8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11" font-weight="700">AI Agent 效率套件 · 可独立按需使用</text>
+  <!-- 节点 01：agy-region-unblock -->
+  <rect x="32" y="54" width="256" height="90" rx="10" fill="#FFFFFF" stroke="#C5D9EE" stroke-width="1.5"/>
+  <text x="46" y="74" fill="#2474CC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">01 · 地区检测修复</text>
+  <text x="46" y="97" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="800">agy-region-unblock</text>
+  <text x="46" y="117" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11.5">解除地区限制 (403/400)</text>
+  <text x="46" y="133" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11.5">免 TUN 智能代理分流与兜底</text>
 
-  <!-- Node 1 -->
-  <rect x="30" y="56" width="194" height="90" rx="10" fill="#FFFFFF" stroke="#C5D9EE" stroke-width="1.5"/>
-  <text x="44" y="76" fill="#2474CC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">01 · 网络解锁</text>
-  <text x="44" y="99" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="800">agy-region-unblock</text>
-  <text x="44" y="119" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5">解除地区限制 (403/400)</text>
-  <text x="44" y="135" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5">免 TUN 智能代理分流</text>
+  <text x="320" y="105" text-anchor="middle" fill="#2474CC" fill-opacity="0.42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">+</text>
 
-  <line x1="227" y1="101" x2="253" y2="101" stroke="#2474CC" stroke-width="2" marker-end="url(#arrowBlueZh)"/>
+  <!-- 节点 02：agy-zh -->
+  <rect x="352" y="54" width="256" height="90" rx="10" fill="#FFFFFF" stroke="#C5D9EE" stroke-width="1.5"/>
+  <text x="366" y="74" fill="#2474CC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">02 · 实时汉化</text>
+  <text x="366" y="97" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800">agy-zh</text>
+  <text x="366" y="117" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11.5">实时中英悬浮球与 3,000+ 词库</text>
+  <text x="366" y="133" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11.5">官方原生中文上线后归档停更</text>
 
-  <!-- Node 2 -->
-  <rect x="260" y="56" width="194" height="90" rx="10" fill="#FFFFFF" stroke="#1E62B5" stroke-width="1.8"/>
-  <text x="274" y="76" fill="#2474CC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">02 · 界面与状态中枢</text>
-  <text x="274" y="99" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800">agy-plus</text>
-  <text x="274" y="119" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5">实时汉化 · 双环额度监测</text>
-  <text x="274" y="135" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5">长文零遮挡划词与语音批注</text>
+  <text x="640" y="105" text-anchor="middle" fill="#2474CC" fill-opacity="0.42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">+</text>
 
-  <line x1="457" y1="101" x2="493" y2="101" stroke="#DD4F22" stroke-width="2" marker-end="url(#arrowOrangeZh)"/>
+  <!-- 节点 03：agy-plus -->
+  <rect x="672" y="54" width="256" height="90" rx="10" fill="#FFFFFF" stroke="#2474CC" stroke-width="1.7"/>
+  <text x="686" y="74" fill="#2474CC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">03 · 额度与预算</text>
+  <text x="686" y="97" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800">agy-plus</text>
+  <text x="686" y="117" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11.5">零改包额度与上下文双环监测</text>
+  <text x="686" y="133" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11.5">API 花费预算与 /compact 提醒</text>
 
-  <!-- Node 3 -->
-  <rect x="500" y="56" width="198" height="90" rx="10" fill="#FFFFFF" stroke="#F0C2B2" stroke-width="1.5"/>
-  <text x="514" y="76" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">03 · 时间轴与跨对话检索</text>
-  <text x="514" y="99" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800">agent-finder</text>
-  <text x="514" y="119" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5">鱼眼时间轴 · 压缩前历史找回</text>
-  <text x="514" y="135" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5">同项目跨对话全文秒搜</text>
+  <!-- 下行橙实线框：跨 Agent 通用线 -->
+  <rect x="18" y="212" width="924" height="144" rx="12" fill="#DD4F22" fill-opacity="0.05" stroke="#DD4F22" stroke-width="1.75"/>
+  <rect x="698" y="220" width="230" height="20" rx="10" fill="#DD4F22"/>
+  <text x="813" y="234" text-anchor="middle" fill="#FAF5E8" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11" font-weight="700">跨 Agent 通用线 · 可独立按需使用</text>
 
-  <line x1="701" y1="101" x2="727" y2="101" stroke="#DD4F22" stroke-width="2" marker-end="url(#arrowOrangeZh)"/>
+  <!-- 桌面端底栏共驻联动总线：agy-plus + agent-finder + agent-mark -->
+  <path d="M 800 147 L 800 174 Q 800 184 790 184 L 668 184" fill="none" stroke="#2474CC" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <path d="M 292 184 L 170 184 Q 160 184 160 194 L 160 249" fill="none" stroke="#DD4F22" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="480" y1="197" x2="480" y2="249" stroke="#DD4F22" stroke-width="1.5" stroke-dasharray="4 3"/>
 
-  <!-- Node 4 -->
-  <rect x="734" y="56" width="196" height="90" rx="10" fill="#FFFFFF" stroke="#F0C2B2" stroke-width="1.5"/>
-  <text x="748" y="76" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">04 · 本地记忆系统插件</text>
-  <text x="748" y="99" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800">seen-it</text>
-  <text x="748" y="119" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5">视频/链接/参考图记住不用重看</text>
-  <text x="748" y="135" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="11.5">防重读 · 缺口续看 · 省 Token</text>
+  <rect x="292" y="171" width="376" height="26" rx="13" fill="#FFFDF9" stroke="#C9C1B0" stroke-width="1.3"/>
+  <circle cx="307" cy="184" r="3" fill="#DD4F22"/>
+  <circle cx="653" cy="184" r="3" fill="#2474CC"/>
+  <text x="480" y="188" text-anchor="middle" fill="#2F3744" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="10.5" font-weight="700">桌面端底栏共驻 · agy-plus + agent-finder + agent-mark</text>
+
+  <!-- 节点 04：agent-finder -->
+  <rect x="32" y="252" width="256" height="90" rx="10" fill="#FFFFFF" stroke="#E58B6D" stroke-width="1.6"/>
+  <text x="46" y="272" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">04 · 跨对话检索</text>
+  <text x="46" y="295" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800">agent-finder</text>
+  <text x="46" y="315" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11.5">纯只读对话时间轴导航</text>
+  <text x="46" y="331" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11.5">同项目跨对话全文检索</text>
+
+  <!-- 搜索直达 -> 批注联动 -->
+  <text x="320" y="287" text-anchor="middle" fill="#C44118" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="9.5" font-weight="700">检索直达</text>
+  <line x1="294" y1="297" x2="345" y2="297" stroke="#DD4F22" stroke-width="1.8" marker-end="url(#arrowOrangeZh)"/>
+  <text x="320" y="311" text-anchor="middle" fill="#C44118" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="9.5" font-weight="700">联动批注</text>
+
+  <!-- 节点 05：agent-mark -->
+  <rect x="352" y="252" width="256" height="90" rx="10" fill="#FFFFFF" stroke="#E58B6D" stroke-width="1.6"/>
+  <text x="366" y="272" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">05 · 长文零遮挡批注</text>
+  <text x="366" y="295" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800">agent-mark</text>
+  <text x="366" y="315" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11.5">跨桌面端 AI 长文零遮挡批注</text>
+  <text x="366" y="331" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11.5">支持划词、逐段与语音批注</text>
+
+  <text x="640" y="303" text-anchor="middle" fill="#DD4F22" fill-opacity="0.42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">+</text>
+
+  <!-- 节点 06：seen-it -->
+  <rect x="672" y="252" width="256" height="90" rx="10" fill="#FFFFFF" stroke="#F0C2B2" stroke-width="1.5"/>
+  <text x="686" y="272" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">06 · 资料记忆防重读</text>
+  <text x="686" y="295" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="800">seen-it</text>
+  <text x="686" y="315" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11.5">本地记住看过的视频与文档</text>
+  <text x="686" y="331" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11.5">防重读省 Token · 缺口精准续看</text>
+
+  <!-- 联动锚点（绘制在卡片边框上层以保持上下对称） -->
+  <circle cx="800" cy="144" r="3.5" fill="#2474CC" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="160" cy="252" r="3.5" fill="#DD4F22" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="480" cy="252" r="3.5" fill="#DD4F22" stroke="#FFFFFF" stroke-width="1"/>
 </svg>
