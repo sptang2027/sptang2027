@@ -59,19 +59,19 @@
 <table width="100%">
   <tr>
     <td width="100%">
-      &nbsp;•&nbsp;&nbsp;<img src="./assets/readme/icons/agent-finder.svg" width="16" height="16" align="absmiddle" alt="agent-finder"> <a href="https://github.com/sptang2027/agent-finder"><strong>agent-finder</strong></a> — <strong>时间轴导航与全文秒搜插件</strong><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icons/bullet-dark.svg"><img src="./assets/readme/icons/bullet-light.svg" width="18" height="16" align="absmiddle" alt=""></picture><img src="./assets/readme/icons/agent-finder.svg" width="16" height="16" align="absmiddle" alt="agent-finder"> <a href="https://github.com/sptang2027/agent-finder"><strong>agent-finder</strong></a> — <strong>时间轴导航与全文秒搜插件</strong><br>
       原生支持 Antigravity、Codex（<code>ChatGPT.app</code>）与 DeepSeek Harness · 鱼眼时间轴 · 压缩前与跨对话只读秒搜 · 零阻尼磁吸检索键 · 4 套外观 · 零依赖纯本地
     </td>
   </tr>
   <tr>
     <td width="100%">
-      &nbsp;•&nbsp;&nbsp;<img src="./assets/readme/icons/agent-mark.svg" width="16" height="16" align="absmiddle" alt="agent-mark"> <a href="https://github.com/sptang2027/agent-mark"><strong>agent-mark</strong></a> — <strong>跨桌面端 AI 长文零遮挡批注插件</strong><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icons/bullet-dark.svg"><img src="./assets/readme/icons/bullet-light.svg" width="18" height="16" align="absmiddle" alt=""></picture><img src="./assets/readme/icons/agent-mark.svg" width="16" height="16" align="absmiddle" alt="agent-mark"> <a href="https://github.com/sptang2027/agent-mark"><strong>agent-mark</strong></a> — <strong>跨桌面端 AI 长文零遮挡批注插件</strong><br>
       原生支持 Antigravity、Codex（<code>ChatGPT.app</code>）与 DeepSeek Harness · 侧边零遮挡让位 · 原生听写语音联动 · 已发批注折叠卡片 · 4 套外观 · 直连 <code>agent-finder</code>
     </td>
   </tr>
   <tr>
     <td width="100%">
-      &nbsp;•&nbsp;&nbsp;<img src="./assets/readme/icons/seen-it.svg" width="16" height="16" align="absmiddle" alt="seen-it"> <a href="https://github.com/sptang2027/seen-it"><strong>seen-it</strong></a> — <strong>本地记忆系统插件</strong><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icons/bullet-dark.svg"><img src="./assets/readme/icons/bullet-light.svg" width="18" height="16" align="absmiddle" alt=""></picture><img src="./assets/readme/icons/seen-it.svg" width="16" height="16" align="absmiddle" alt="seen-it"> <a href="https://github.com/sptang2027/seen-it"><strong>seen-it</strong></a> — <strong>本地记忆系统插件</strong><br>
       视频、链接、文档、参考图看过就记住 · 自动防重读 · 长视频只补缺口 · 跨项目直接复用 · 实打实省 Token · 可独立使用，内置 MCP 服务
     </td>
   </tr>

@@ -59,19 +59,19 @@ Multi-agent systems and modular productivity tools — each works standalone or 
 <table width="100%">
   <tr>
     <td width="100%">
-      &nbsp;•&nbsp;&nbsp;<img src="./assets/readme/icons/agent-finder.svg" width="16" height="16" align="absmiddle" alt="agent-finder"> <a href="https://github.com/sptang2027/agent-finder"><strong>agent-finder</strong></a> — <strong>Timeline Navigation &amp; Full-Text Search Plugin</strong><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icons/bullet-dark.svg"><img src="./assets/readme/icons/bullet-light.svg" width="18" height="16" align="absmiddle" alt=""></picture><img src="./assets/readme/icons/agent-finder.svg" width="16" height="16" align="absmiddle" alt="agent-finder"> <a href="https://github.com/sptang2027/agent-finder"><strong>agent-finder</strong></a> — <strong>Timeline Navigation &amp; Full-Text Search Plugin</strong><br>
       Native support for Antigravity, Codex (<code>ChatGPT.app</code>) &amp; DeepSeek Harness · Edge fisheye timeline · Pre-compact &amp; cross-conversation search · Zero-damping magnetic Find button · 4 themes · Zero dependencies, local read-only
     </td>
   </tr>
   <tr>
     <td width="100%">
-      &nbsp;•&nbsp;&nbsp;<img src="./assets/readme/icons/agent-mark.svg" width="16" height="16" align="absmiddle" alt="agent-mark"> <a href="https://github.com/sptang2027/agent-mark"><strong>agent-mark</strong></a> — <strong>Non-Blocking Long-Form Annotation Plugin</strong><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icons/bullet-dark.svg"><img src="./assets/readme/icons/bullet-light.svg" width="18" height="16" align="absmiddle" alt=""></picture><img src="./assets/readme/icons/agent-mark.svg" width="16" height="16" align="absmiddle" alt="agent-mark"> <a href="https://github.com/sptang2027/agent-mark"><strong>agent-mark</strong></a> — <strong>Non-Blocking Long-Form Annotation Plugin</strong><br>
       Native support for Antigravity, Codex (<code>ChatGPT.app</code>) &amp; DeepSeek Harness · Side non-occluding popover · Native voice dictation · Collapsible sent cards · 4 themes · Links directly with <code>agent-finder</code>
     </td>
   </tr>
   <tr>
     <td width="100%">
-      &nbsp;•&nbsp;&nbsp;<img src="./assets/readme/icons/seen-it.svg" width="16" height="16" align="absmiddle" alt="seen-it"> <a href="https://github.com/sptang2027/seen-it"><strong>seen-it</strong></a> — <strong>Local Memory Plugin</strong><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icons/bullet-dark.svg"><img src="./assets/readme/icons/bullet-light.svg" width="18" height="16" align="absmiddle" alt=""></picture><img src="./assets/readme/icons/seen-it.svg" width="16" height="16" align="absmiddle" alt="seen-it"> <a href="https://github.com/sptang2027/seen-it"><strong>seen-it</strong></a> — <strong>Local Memory Plugin</strong><br>
       Remembers watched videos, links, docs &amp; reference images · Auto-skips duplicate re-reads · Fills video gaps only · Cross-project reuse · Slashes token spend · Standalone plugin with built-in MCP server
     </td>
   </tr>
