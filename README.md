@@ -90,14 +90,14 @@ Reusable, model-agnostic Agent Skills compatible with Antigravity, Claude Code, 
 <table>
   <tr>
     <td width="34%">
-      <a href="https://feidao.sptang.uno">
+      <a href="https://feidao.sptang.com">
         <img src="./assets/readme/feidao-cover-16x9.jpg" width="100%" alt="Feidao Comic (《小李飞刀》水墨连载漫画)">
       </a>
     </td>
     <td width="66%" valign="middle">
       <strong>Feidao Comic (《小李飞刀》水墨连载漫画)</strong><br><br>
       Interactive Chinese ink-brush wuxia web comic faithful to Gu Long's classic text, powered by custom AI visual consistency workflows (Chapters 1–11 live).<br><br>
-      <a href="https://feidao.sptang.uno"><strong>Read online at feidao.sptang.uno ↗</strong></a>
+      <a href="https://feidao.sptang.com"><strong>Read online at feidao.sptang.com ↗</strong></a>
     </td>
   </tr>
 </table>
@@ -105,14 +105,14 @@ Reusable, model-agnostic Agent Skills compatible with Antigravity, Claude Code, 
 <table>
   <tr>
     <td width="34%">
-      <a href="https://hollycut.sptang.uno">
-        <img src="./assets/readme/hollycut-cover.jpg" width="100%" alt="Hollywood Cut (hollycut.sptang.uno)">
+      <a href="https://hollycut.sptang.com">
+        <img src="./assets/readme/hollycut-cover.jpg" width="100%" alt="Hollywood Cut (hollycut.sptang.com)">
       </a>
     </td>
     <td width="66%" valign="middle">
       <strong>Hollywood Cut · Behind-the-Scenes Set Photo Studio</strong><br><br>
       Interactive online showcase for generating candid Hollywood behind-the-scenes set photos — try directly with your own API key (lightweight, stateless without cloud storage) or install the open-source Agent Skill.<br><br>
-      <a href="https://hollycut.sptang.uno"><strong>Live Showcase ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/sptang2027/spt-hollycut"><strong>Open-Source Skill (spt-hollycut) ↗</strong></a>
+      <a href="https://hollycut.sptang.com"><strong>Live Showcase ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/sptang2027/spt-hollycut"><strong>Open-Source Skill (spt-hollycut) ↗</strong></a>
     </td>
   </tr>
 </table>
