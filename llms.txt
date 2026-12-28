@@ -39,8 +39,8 @@
 
 ## Live Web Works
 
-- [《小李飞刀》水墨连载漫画 (Feidao Comic)](https://feidao.sptang.uno): Interactive Chinese ink-brush wuxia web comic faithful to Gu Long's classic novel *Duoqing Jianke Wuqing Jian* (*多情剑客无情剑*), crafted with AI visual consistency workflows. Features desktop and mobile scroll/page-flip reading modes and PWA home-screen support.
-- [Hollywood Cut](https://hollycut.sptang.uno): Lightweight online showcase for generating candid Hollywood behind-the-scenes movie set photos. Supports bring-your-own-API-key (BYOK) usage without cloud photo storage. Companion open-source Agent Skill: https://github.com/sptang2027/spt-hollycut
+- [《小李飞刀》水墨连载漫画 (Feidao Comic)](https://feidao.sptang.com): Interactive Chinese ink-brush wuxia web comic faithful to Gu Long's classic novel *Duoqing Jianke Wuqing Jian* (*多情剑客无情剑*), crafted with AI visual consistency workflows. Features desktop and mobile scroll/page-flip reading modes and PWA home-screen support.
+- [Hollywood Cut](https://hollycut.sptang.com): Lightweight online showcase for generating candid Hollywood behind-the-scenes movie set photos. Supports bring-your-own-API-key (BYOK) usage without cloud photo storage. Companion open-source Agent Skill: https://github.com/sptang2027/spt-hollycut
 - [MixStar](https://mixstar-online.vercel.app): Interactive AI cinema studio where users upload one photo to step directly into real scenes from classic films — complete with period costumes, cinematography, and film grain so it feels like actually acting on set. Includes live film and cast search, cloud `My Cinema` gallery, and bring-your-own-API-key (BYOK) online generation. Companion open-source Agent Skill: https://github.com/sptang2027/spt-mixstar
 
 ## Other Utility
