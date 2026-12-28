@@ -90,14 +90,14 @@
 <table>
   <tr>
     <td width="34%">
-      <a href="https://feidao.sptang.uno">
+      <a href="https://feidao.sptang.com">
         <img src="./assets/readme/feidao-cover-16x9.jpg" width="100%" alt="《小李飞刀》国风水墨连载漫画封面">
       </a>
     </td>
     <td width="66%" valign="middle">
       <strong>《小李飞刀》水墨连载漫画</strong><br><br>
       忠于古龙原著文字的国风水墨武侠互动漫画站，基于自研 AI 视觉一致性工作流打造（已连载至第 11 回）。<br><br>
-      <a href="https://feidao.sptang.uno"><strong>立即在线阅读 feidao.sptang.uno ↗</strong></a>
+      <a href="https://feidao.sptang.com"><strong>立即在线阅读 feidao.sptang.com ↗</strong></a>
     </td>
   </tr>
 </table>
@@ -105,14 +105,14 @@
 <table>
   <tr>
     <td width="34%">
-      <a href="https://hollycut.sptang.uno">
+      <a href="https://hollycut.sptang.com">
         <img src="./assets/readme/hollycut-cover.jpg" width="100%" alt="Hollywood Cut 好莱坞片场幕后合影展示站">
       </a>
     </td>
     <td width="66%" valign="middle">
       <strong>Hollywood Cut · 好莱坞片场幕后合影</strong><br><br>
       电影片场探班合影在线体验站——轻量免注册即用（不带云端存储），支持自带 API Key 在线试玩，也提供开源 Agent Skill 直接装进本地复用。<br><br>
-      <a href="https://hollycut.sptang.uno"><strong>在线展厅 ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/sptang2027/spt-hollycut"><strong>开源 Skill (spt-hollycut) ↗</strong></a>
+      <a href="https://hollycut.sptang.com"><strong>在线展厅 ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/sptang2027/spt-hollycut"><strong>开源 Skill (spt-hollycut) ↗</strong></a>
     </td>
   </tr>
 </table>
