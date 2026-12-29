@@ -1,8 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 374" role="img" aria-label="Dual-Track AI Agent Toolchain Map: Antigravity Dedicated and Cross-Agent Suite">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 384" role="img" aria-label="Dual-Track AI Agent Toolchain Map: Antigravity Dedicated and Cross-Agent Suite including pass-on">
   <defs>
     <linearGradient id="bgCard" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#FAF8F3"/>
       <stop offset="100%" stop-color="#F2EEE5"/>
+    </linearGradient>
+    <linearGradient id="relayLine" gradientUnits="userSpaceOnUse" x1="826" y1="147" x2="826" y2="257">
+      <stop offset="0%" stop-color="#2474CC"/>
+      <stop offset="100%" stop-color="#DD4F22"/>
     </linearGradient>
     <marker id="arrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
       <path d="M0,1 L9,5 L0,9 Z" fill="#DD4F22"/>
@@ -10,7 +14,7 @@
   </defs>
 
   <!-- Outer studio card (legible in both GitHub Light & Dark modes) -->
-  <rect x="1" y="1" width="958" height="372" rx="14" fill="url(#bgCard)" stroke="#DCD6C8" stroke-width="1.5"/>
+  <rect x="1" y="1" width="958" height="382" rx="14" fill="url(#bgCard)" stroke="#DCD6C8" stroke-width="1.5"/>
 
   <!-- Track 1: Antigravity Dedicated -->
   <rect x="18" y="16" width="924" height="140" rx="12" fill="#2474CC" fill-opacity="0.06" stroke="#2474CC" stroke-width="1.5" stroke-dasharray="6 4"/>
@@ -43,51 +47,69 @@
   <text x="686" y="117" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Zero-patch dual-ring quota HUD</text>
   <text x="686" y="133" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">API spend budget &amp; /compact</text>
 
-  <!-- Track 2: Cross-Agent Suite -->
-  <rect x="18" y="212" width="924" height="144" rx="12" fill="#DD4F22" fill-opacity="0.05" stroke="#DD4F22" stroke-width="1.75"/>
-  <rect x="664" y="220" width="264" height="20" rx="10" fill="#DD4F22"/>
-  <text x="796" y="233.5" text-anchor="middle" fill="#FAF5E8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.5">CROSS-AGENT SUITE · MODULAR</text>
+  <!-- Track 2: Cross-Agent Suite (4-Tool Modular Row) -->
+  <rect x="18" y="218" width="924" height="148" rx="12" fill="#DD4F22" fill-opacity="0.05" stroke="#DD4F22" stroke-width="1.75"/>
+  <rect x="470" y="226" width="264" height="20" rx="10" fill="#DD4F22"/>
+  <text x="602" y="239.5" text-anchor="middle" fill="#FAF5E8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.5">CROSS-AGENT SUITE · MODULAR</text>
 
-  <!-- Desktop Cross-Linkage Bus: agy-plus + agent-finder + agent-mark -->
-  <path d="M 800 147 L 800 174 Q 800 184 790 184 L 686 184" fill="none" stroke="#2474CC" stroke-width="1.5" stroke-dasharray="4 3"/>
-  <path d="M 274 184 L 170 184 Q 160 184 160 194 L 160 249" fill="none" stroke="#DD4F22" stroke-width="1.5" stroke-dasharray="4 3"/>
-  <line x1="480" y1="197" x2="480" y2="249" stroke="#DD4F22" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <!-- Desktop Bottom Bar Bus: agy-plus <-> agent-finder + agent-mark -->
+  <path d="M 740 147 L 740 177 Q 740 187 730 187 L 672 187" fill="none" stroke="#2474CC" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <path d="M 224 187 L 144 187 Q 134 187 134 197 L 134 257" fill="none" stroke="#DD4F22" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="378" y1="200" x2="378" y2="257" stroke="#DD4F22" stroke-width="1.5" stroke-dasharray="4 3"/>
 
-  <rect x="274" y="171" width="412" height="26" rx="13" fill="#FFFDF9" stroke="#C9C1B0" stroke-width="1.3"/>
-  <circle cx="289" cy="184" r="3" fill="#DD4F22"/>
-  <circle cx="671" cy="184" r="3" fill="#2474CC"/>
-  <text x="480" y="187.5" text-anchor="middle" fill="#2F3744" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">DESKTOP BOTTOM BAR · agy-plus + agent-finder + agent-mark</text>
+  <rect x="224" y="174" width="448" height="26" rx="13" fill="#FFFDF9" stroke="#C9C1B0" stroke-width="1.3"/>
+  <circle cx="239" cy="187" r="3" fill="#DD4F22"/>
+  <circle cx="657" cy="187" r="3" fill="#2474CC"/>
+  <text x="448" y="190.5" text-anchor="middle" fill="#2F3744" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">DESKTOP BOTTOM BAR · agy-plus + agent-finder + agent-mark</text>
+
+  <!-- 75%/90% Context Alert -> Pass On Relay Direct Link -->
+  <line x1="826" y1="147" x2="826" y2="257" stroke="url(#relayLine)" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <rect x="769" y="175" width="114" height="24" rx="12" fill="#FFFDF9" stroke="#C9C1B0" stroke-width="1.3"/>
+  <circle cx="782" cy="187" r="2.8" fill="#2474CC"/>
+  <circle cx="870" cy="187" r="2.8" fill="#DD4F22"/>
+  <text x="826" y="190.5" text-anchor="middle" fill="#2F3744" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">75% RELAY</text>
 
   <!-- Node 04: agent-finder -->
-  <rect x="32" y="252" width="256" height="90" rx="10" fill="#FFFFFF" stroke="#E58B6D" stroke-width="1.6"/>
-  <text x="46" y="272" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">04 · HUMAN RECALL</text>
-  <text x="46" y="295" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="800">agent-finder</text>
-  <text x="46" y="315" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Read-only chat timeline &amp;</text>
-  <text x="46" y="331" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">cross-chat full-text search</text>
+  <rect x="32" y="260" width="204" height="92" rx="10" fill="#FFFFFF" stroke="#E58B6D" stroke-width="1.6"/>
+  <text x="44" y="279" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">04 · HUMAN RECALL</text>
+  <text x="44" y="301" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800">agent-finder</text>
+  <text x="44" y="321" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Read-only chat timeline &amp;</text>
+  <text x="44" y="337" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">cross-chat full-text search</text>
 
   <!-- Direct Search -> Annotate Linkage -->
-  <text x="320" y="287" text-anchor="middle" fill="#C44118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700">Search</text>
-  <line x1="294" y1="297" x2="345" y2="297" stroke="#DD4F22" stroke-width="1.8" marker-end="url(#arrowOrange)"/>
-  <text x="320" y="311" text-anchor="middle" fill="#C44118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700">to Mark</text>
+  <text x="256" y="294" text-anchor="middle" fill="#C44118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700">Search</text>
+  <line x1="240" y1="304" x2="271" y2="304" stroke="#DD4F22" stroke-width="1.7" marker-end="url(#arrowOrange)"/>
+  <text x="256" y="317" text-anchor="middle" fill="#C44118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="700">to Mark</text>
 
   <!-- Node 05: agent-mark -->
-  <rect x="352" y="252" width="256" height="90" rx="10" fill="#FFFFFF" stroke="#E58B6D" stroke-width="1.6"/>
-  <text x="366" y="272" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">05 · LONG-FORM REVIEW</text>
-  <text x="366" y="295" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="800">agent-mark</text>
-  <text x="366" y="315" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Non-blocking inline, paragraph</text>
-  <text x="366" y="331" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">&amp; voice annotations on desktop</text>
+  <rect x="276" y="260" width="204" height="92" rx="10" fill="#FFFFFF" stroke="#E58B6D" stroke-width="1.6"/>
+  <text x="288" y="279" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">05 · LONG-FORM REVIEW</text>
+  <text x="288" y="301" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800">agent-mark</text>
+  <text x="288" y="321" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Non-blocking inline, quote</text>
+  <text x="288" y="337" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">&amp; voice annotations</text>
 
-  <text x="640" y="303" text-anchor="middle" fill="#DD4F22" fill-opacity="0.42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">+</text>
+  <text x="490" y="312" text-anchor="middle" fill="#DD4F22" fill-opacity="0.45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="600">+</text>
 
   <!-- Node 06: seen-it -->
-  <rect x="672" y="252" width="256" height="90" rx="10" fill="#FFFFFF" stroke="#F0C2B2" stroke-width="1.5"/>
-  <text x="686" y="272" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">06 · AI MEMORY</text>
-  <text x="686" y="295" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="800">seen-it</text>
-  <text x="686" y="315" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Local media &amp; doc memory to</text>
-  <text x="686" y="331" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">skip re-reads &amp; save tokens</text>
+  <rect x="500" y="260" width="204" height="92" rx="10" fill="#FFFFFF" stroke="#F0C2B2" stroke-width="1.5"/>
+  <text x="512" y="279" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">06 · AI MEMORY</text>
+  <text x="512" y="301" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800">seen-it</text>
+  <text x="512" y="321" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Local media &amp; doc memory</text>
+  <text x="512" y="337" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Skip re-reads · save tokens</text>
+
+  <text x="714" y="312" text-anchor="middle" fill="#DD4F22" fill-opacity="0.45" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="600">+</text>
+
+  <!-- Node 07: pass-on -->
+  <rect x="724" y="260" width="204" height="92" rx="10" fill="#FFFFFF" stroke="#E58B6D" stroke-width="1.6"/>
+  <text x="736" y="279" fill="#DD4F22" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">07 · SESSION RELAY</text>
+  <text x="736" y="301" fill="#141820" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800">pass-on</text>
+  <text x="736" y="321" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Hot handoff to fresh chats</text>
+  <text x="736" y="337" fill="#525B68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Cross-project memory</text>
 
   <!-- Linkage Anchor Dots (rendered above card borders for visual symmetry) -->
-  <circle cx="800" cy="144" r="3.5" fill="#2474CC" stroke="#FFFFFF" stroke-width="1"/>
-  <circle cx="160" cy="252" r="3.5" fill="#DD4F22" stroke="#FFFFFF" stroke-width="1"/>
-  <circle cx="480" cy="252" r="3.5" fill="#DD4F22" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="740" cy="144" r="3.5" fill="#2474CC" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="826" cy="144" r="3.5" fill="#2474CC" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="134" cy="260" r="3.5" fill="#DD4F22" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="378" cy="260" r="3.5" fill="#DD4F22" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="826" cy="260" r="3.5" fill="#DD4F22" stroke="#FFFFFF" stroke-width="1"/>
 </svg>

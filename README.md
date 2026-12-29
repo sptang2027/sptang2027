@@ -48,7 +48,7 @@
 Multi-agent systems and modular productivity tools — each works standalone or together as a seamless workflow:
 
 <p align="center">
-  <img src="./assets/readme/toolchain-map.svg" width="100%" alt="Modular AI Agent Toolchain: Antigravity Dedicated (agy-region-unblock, agy-zh, agy-plus) & Cross-Agent Suite (agent-finder, agent-mark, seen-it)">
+  <img src="./assets/readme/toolchain-map.svg" width="100%" alt="Modular AI Agent Toolchain: Antigravity Dedicated (agy-region-unblock, agy-zh, agy-plus) & Cross-Agent Suite (agent-finder, agent-mark, seen-it, pass-on)">
 </p>
 
 - 🧠 [**spt-lifeos**](https://github.com/sptang2027/spt-lifeos) — Self-evolving multi-agent AI second brain & PKM OS (5 layers, 10 agents, pure Markdown out of the box).
@@ -73,6 +73,12 @@ Multi-agent systems and modular productivity tools — each works standalone or 
     <td width="100%">
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icons/bullet-dark.svg"><img src="./assets/readme/icons/bullet-light.svg" width="18" height="16" align="absmiddle" alt=""></picture><img src="./assets/readme/icons/seen-it.svg" width="16" height="16" align="absmiddle" alt="seen-it"> <a href="https://github.com/sptang2027/seen-it"><strong>seen-it</strong></a> — <strong>Local Memory Plugin</strong><br>
       Remembers watched videos, links, docs &amp; reference images · Auto-skips duplicate re-reads · Fills video gaps only · Cross-project reuse · Slashes token spend · Standalone plugin with built-in MCP server
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icons/bullet-dark.svg"><img src="./assets/readme/icons/bullet-light.svg" width="18" height="16" align="absmiddle" alt=""></picture><img src="./assets/readme/icons/pass-on.svg" width="16" height="16" align="absmiddle" alt="pass-on"> <a href="https://github.com/sptang2027/pass-on"><strong>pass-on</strong></a> — <strong>Hot Session Handoff &amp; Working Memory Plugin</strong><br>
+      Relays bloated chats into fresh windows seamlessly · Convergent lossless briefs + <code>keyFiles</code> pointers · Exact model inheritance · Adaptive reminders with <code>agy-plus</code> · Cross-tool live rescue · Zero dependencies, 4-theme MCP board
     </td>
   </tr>
 </table>

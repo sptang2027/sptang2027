@@ -48,7 +48,7 @@
 多 Agent 系统与模块化效率插件，每个工具均可独立按需使用，也能按使用场景自由组合：
 
 <p align="center">
-  <img src="./assets/readme/toolchain-map.zh-CN.svg" width="100%" alt="模块化 AI Agent 工具链：Antigravity 专属（agy-region-unblock、agy-zh、agy-plus）与跨 Agent 通用（agent-finder、agent-mark、seen-it）">
+  <img src="./assets/readme/toolchain-map.zh-CN.svg" width="100%" alt="模块化 AI Agent 工具链：Antigravity 专属（agy-region-unblock、agy-zh、agy-plus）与跨 Agent 通用（agent-finder、agent-mark、seen-it、pass-on）">
 </p>
 
 - 🧠 [**spt-lifeos**](https://github.com/sptang2027/spt-lifeos) — 会自我进化的 AI 第二大脑操作系统，五层架构、10 个协同 Agent，纯 Markdown 下载即用。
@@ -73,6 +73,12 @@
     <td width="100%">
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icons/bullet-dark.svg"><img src="./assets/readme/icons/bullet-light.svg" width="18" height="16" align="absmiddle" alt=""></picture><img src="./assets/readme/icons/seen-it.svg" width="16" height="16" align="absmiddle" alt="seen-it"> <a href="https://github.com/sptang2027/seen-it"><strong>seen-it</strong></a> — <strong>本地记忆系统插件</strong><br>
       视频、链接、文档、参考图看过就记住 · 自动防重读 · 长视频只补缺口 · 跨项目直接复用 · 实打实省 Token · 可独立使用，内置 MCP 服务
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/readme/icons/bullet-dark.svg"><img src="./assets/readme/icons/bullet-light.svg" width="18" height="16" align="absmiddle" alt=""></picture><img src="./assets/readme/icons/pass-on.svg" width="16" height="16" align="absmiddle" alt="pass-on"> <a href="https://github.com/sptang2027/pass-on"><strong>pass-on</strong></a> — <strong>长对话热交接与工作记忆插件</strong><br>
+      长对话一键打包换清爽新窗 · 收敛式无损交接单与 <code>keyFiles</code> 索引 · 主窗口原模型继承 · 与 <code>agy-plus</code> 双档自适应提醒联动 · 额度耗尽跨端救援 · 零依赖纯本地 4 套外观
     </td>
   </tr>
 </table>
